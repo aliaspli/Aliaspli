@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Ali Alaspli (Ali Omar)</title>
-<meta name="description" content="Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, detention in 2016, Libya Crimes Watch, work at the UN and the ICC, writing and memberships.">
+<meta name="description" content="Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, Libya Crimes Watch, the UN Security Council, the ICC and his writing.">
 <meta name="author" content="Ali Alaspli">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#ffffff">
@@ -12,7 +12,11 @@
 <link rel="alternate" hreflang="en" href="https://aliaspli.com/about/">
 <link rel="alternate" hreflang="ar" href="https://aliaspli.com/ar/about/">
 <link rel="alternate" hreflang="x-default" href="https://aliaspli.com/about/">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="format-detection" content="telephone=no">
 <link rel="preload" href="../fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <meta property="og:type" content="website">
@@ -21,13 +25,18 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="ar_LY">
 <meta property="og:title" content="About Ali Alaspli (Ali Omar)">
-<meta property="og:description" content="Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, detention in 2016, Libya Crimes Watch, work at the UN and the ICC, writing and memberships.">
-<meta property="og:image" content="https://aliaspli.com/AliAlaspli.jpg">
-<meta property="og:image:width" content="1428">
-<meta property="og:image:height" content="1428">
-<meta property="og:image:alt" content="Ali Alaspli">
+<meta property="og:description" content="Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, Libya Crimes Watch, the UN Security Council, the ICC and his writing.">
+<meta property="og:image" content="https://aliaspli.com/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ali Alaspli, United Nations Office at Geneva">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@aliaspli">
+<meta name="twitter:creator" content="@aliaspli">
+<meta name="twitter:title" content="About Ali Alaspli (Ali Omar)">
+<meta name="twitter:description" content="Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, Libya Crimes Watch, the UN Security Council, the ICC and his writing.">
+<meta name="twitter:image" content="https://aliaspli.com/og-image.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -37,17 +46,24 @@
    "@id": "https://aliaspli.com/#website",
    "url": "https://aliaspli.com/",
    "name": "Ali Alaspli",
+   "alternateName": "علي العسبلي",
    "inLanguage": [
     "en",
     "ar"
-   ]
+   ],
+   "publisher": {
+    "@id": "https://aliaspli.com/#person"
+   },
+   "author": {
+    "@id": "https://aliaspli.com/#person"
+   }
   },
   {
    "@type": "AboutPage",
    "@id": "https://aliaspli.com/about/#page",
    "url": "https://aliaspli.com/about/",
    "name": "About Ali Alaspli (Ali Omar)",
-   "description": "Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, detention in 2016, Libya Crimes Watch, work at the UN and the ICC, writing and memberships.",
+   "description": "Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, Libya Crimes Watch, the UN Security Council, the ICC and his writing.",
    "inLanguage": "en",
    "dateModified": "2026-12-14",
    "isPartOf": {
@@ -75,6 +91,9 @@
    },
    "mainEntity": {
     "@id": "https://aliaspli.com/#person"
+   },
+   "primaryImageOfPage": {
+    "@id": "https://aliaspli.com/#portrait"
    }
   },
   {
@@ -110,8 +129,27 @@
     "sameAs": "https://www.wikidata.org/wiki/Q145"
    },
    "url": "https://aliaspli.com/",
-   "image": "https://aliaspli.com/ali-alaspli-portrait.jpg",
-   "description": "Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender and writer and a former prisoner of conscience. He founded Libya Crimes Watch in 2019 and has led it since.",
+   "mainEntityOfPage": "https://aliaspli.com/about/",
+   "image": {
+    "@type": "ImageObject",
+    "@id": "https://aliaspli.com/#portrait",
+    "url": "https://aliaspli.com/ali-alaspli-portrait.jpg",
+    "contentUrl": "https://aliaspli.com/ali-alaspli-portrait.jpg",
+    "width": 854,
+    "height": 1382,
+    "caption": "Ali Alaspli at the United Nations Office at Geneva, 2026"
+   },
+   "hasOccupation": [
+    {
+     "@type": "Occupation",
+     "name": "Human rights defender"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Writer"
+    }
+   ],
+   "description": "Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender, researcher and writer, and a former prisoner of conscience. He founded Libya Crimes Watch (LCW) in 2019 and is its director. He lives in the United Kingdom.",
    "jobTitle": "Director",
    "worksFor": {
     "@type": [
@@ -136,16 +174,26 @@
    },
    "memberOf": [
     {
-     "@type": "Organization",
-     "name": "World Organisation Against Torture",
-     "alternateName": "OMCT",
-     "url": "https://www.omct.org"
+     "@type": "OrganizationRole",
+     "roleName": "Member of the General Assembly",
+     "startDate": "2025",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "World Organisation Against Torture",
+      "alternateName": "OMCT",
+      "url": "https://www.omct.org"
+     }
     },
     {
-     "@type": "Organization",
-     "name": "Royal Society for Arts, Manufactures and Commerce",
-     "alternateName": "RSA",
-     "url": "https://www.thersa.org"
+     "@type": "OrganizationRole",
+     "roleName": "Fellow",
+     "startDate": "2026",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Royal Society for Arts, Manufactures and Commerce",
+      "alternateName": "RSA",
+      "url": "https://www.thersa.org"
+     }
     }
    ],
    "award": [
@@ -212,14 +260,15 @@
 
 <div class="ph"><h1>About</h1><p>I wrote the biography below in the third person so that journalists and event organisers can use it as it is.</p></div>
 <section class="g rv" id="bio" aria-labelledby="bio-h"><h2 id="bio-h">Biography</h2><div class="c"><div class="prose">
-<p>Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender, researcher and writer.</p>
-<p>He was born in Libya in 1992. When the uprising began in February 2011 he started recording abuses in the east of the country, and over the following years he worked independently, advising Libyan and international organisations on documentation and advocacy.</p>
-<p>In March 2016 he was abducted and held for 120 days in Qarnada military prison because he had criticised armed groups in public. After his release in July he left for Tunisia, as the threats against him continued. He moved to the United Kingdom in 2019 and has lived there since.</p>
-<p>On 24 March 2019 he founded Libya Crimes Watch (LCW), which he still leads. Survivors of serious abuses run the organisation, and a team of field researchers inside Libya gathers its evidence. Its monthly reports cover killings, arbitrary arrests, enforced disappearances and the deaths of migrants. In 2025 LCW documented 859 grave violations and referred 11 witnesses to the International Criminal Court.</p>
-<p>Much of his work happens in international forums. In December 2023 he delivered a joint statement by LCW and Libyan civil society groups to the ICC Assembly of States Parties in New York. On 16 December 2024 he briefed the UN Security Council and asked its members to put accountability for torture and arbitrary detention ahead of election planning. He has also spoken at the UN Human Rights Council, and in August 2025 he presented LCW's statement at the pre-session for Libya's Universal Periodic Review in Geneva.</p>
-<p>He writes in Arabic and English about justice, impunity and the ICC's Libya investigation, and his articles appear in Al Jazeera, Al-Araby Al-Jadeed, Arabi21 and on the Ceasefire Centre for Civilian Rights blog. He joined the General Assembly of the World Organisation Against Torture in 2025 and became a Fellow of the Royal Society of Arts in 2026.</p>
+<p>Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender, researcher and writer, and a former prisoner of conscience. He founded Libya Crimes Watch (LCW) in 2019 and is its director. He lives in the United Kingdom.</p>
+<p>He was born in Libya in 1992. In February 2011, when the uprising began, he started documenting abuses in the east of the country. In the years that followed he worked independently and advised Libyan and international organisations on documentation and advocacy.</p>
+<p>In March 2016 he was abducted and held for 120 days in Qarnada military prison because he had criticised armed groups in public. He was released in July 2016 and left for Tunisia after further threats against his life. He settled in the United Kingdom in 2019.</p>
+<p>He founded LCW on 24 March 2019. Survivors of serious abuses lead the organisation, and its field researchers in Libya document unlawful killings, arbitrary detention, enforced disappearance, torture and abuses against migrants. In 2025 LCW documented 859 grave violations and referred 11 witnesses to the International Criminal Court (ICC).</p>
+<p>He takes this evidence to international bodies. In December 2023 he delivered a joint statement on behalf of LCW and Libyan civil society organisations at the 22nd session of the ICC Assembly of States Parties in New York. On 16 December 2024 he briefed the UN Security Council and called for accountability to come before any political or electoral process. He has also spoken at the UN Human Rights Council, and in August 2025 he delivered LCW's statement at the pre-session of Libya's Universal Periodic Review in Geneva.</p>
+<p>He writes in Arabic and English on justice, impunity and the ICC's work in Libya. His articles appear in Al Jazeera, Al-Araby Al-Jadeed, Arabi21 and on the Ceasefire Centre for Civilian Rights blog. In 2026 LCW and the International Commission of Jurists published a joint report on migration cooperation between the European Union and Libya.</p>
+<p>He was elected to the General Assembly of the World Organisation Against Torture (OMCT) in 2025 and became a Fellow of the Royal Society of Arts (FRSA) in 2026.</p>
 </div></div></section>
-<section class="g rv" id="timeline" aria-labelledby="timeline-h"><h2 id="timeline-h">Timeline</h2><div class="c"><ol class="tl"><li><span class="y">1992</span><div><p>Born in Libya.</p></div></li><li><span class="y">2011</span><div><p>Begins documenting abuses in eastern Libya.</p></div></li><li><span class="y">2016</span><div><p>Held for 120 days in Qarnada military prison. Leaves for Tunisia after his release.</p></div></li><li><span class="y">2019</span><div><p>Moves to the United Kingdom and founds Libya Crimes Watch.</p></div></li><li><span class="y">2023</span><div><p>Joint civil society statement at the 22nd Assembly of States Parties to the ICC, New York.</p></div></li><li><span class="y">2024</span><div><p>Briefs the UN Security Council on human rights in Libya.</p><p>Writing award from the International Center for Transitional Justice.</p></div></li><li><span class="y">2025</span><div><p>LCW statement at the pre-session for Libya's Universal Periodic Review, Geneva.</p><p>Elected to the General Assembly of the World Organisation Against Torture.</p></div></li><li><span class="y">2026</span><div><p>Joint report with the International Commission of Jurists on EU-Libya migration cooperation.</p><p>Fellow of the Royal Society of Arts.</p></div></li></ol></div></section>
+<section class="g rv" id="timeline" aria-labelledby="timeline-h"><h2 id="timeline-h">Timeline</h2><div class="c"><ol class="tl"><li><span class="y">1992</span><div><p>Born in Libya.</p></div></li><li><span class="y">2011</span><div><p>Starts documenting abuses in eastern Libya.</p></div></li><li><span class="y">2016</span><div><p>Held for 120 days in Qarnada military prison, then leaves for Tunisia.</p></div></li><li><span class="y">2019</span><div><p>Settles in the United Kingdom and founds Libya Crimes Watch on 24 March.</p></div></li><li><span class="y">2023</span><div><p>Delivers a joint civil society statement at the 22nd session of the ICC Assembly of States Parties, New York.</p></div></li><li><span class="y">2024</span><div><p>Briefs the UN Security Council on human rights in Libya, 16 December.</p><p>Receives a writing award from the International Center for Transitional Justice (ICTJ).</p></div></li><li><span class="y">2025</span><div><p>Delivers LCW's statement at the pre-session of Libya's Universal Periodic Review, Geneva.</p><p>Elected to the General Assembly of the World Organisation Against Torture.</p></div></li><li><span class="y">2026</span><div><p>LCW and the International Commission of Jurists publish a joint report on migration cooperation between the EU and Libya.</p><p>Becomes a Fellow of the Royal Society of Arts.</p></div></li></ol></div></section>
 <section class="g rv" id="areas" aria-labelledby="areas-h"><h2 id="areas-h">Areas of work</h2><div class="c"><ul class="inline"><li>Documenting grave violations</li><li>the International Criminal Court</li><li>UN human rights mechanisms</li><li>arbitrary detention and enforced disappearance</li><li>freedom of expression</li><li>running civil society organisations</li></ul></div></section>
 <section class="g rv" id="members" aria-labelledby="members-h"><h2 id="members-h">Memberships</h2><div class="c"><ul class="list"><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><div><span class="d">2026</span><span class="t">Fellow</span><span class="s">Royal Society for Arts, Manufactures and Commerce, London</span></div></li><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><div><span class="d">2025</span><span class="t">Member of the General Assembly</span><span class="s">World Organisation Against Torture (OMCT), Geneva</span></div></li><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span><div><span class="d">2024</span><span class="t">Writing award</span><span class="s">International Center for Transitional Justice (ICTJ)</span></div></li></ul></div></section>
 <section class="g rv" id="press" aria-labelledby="press-h"><h2 id="press-h">Press</h2><div class="c"><ul class="list"><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18" /> <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /> <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /> <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /> <path d="M7 21h10" /></svg></span><div><span class="d">May 2026</span><a class="t" href="https://coalitionfortheicc.org/news/el-hishri-confirmation-charges-hearing-libya-situation" target="_blank" rel="noopener">El Hishri confirmation of charges hearing: a long-awaited step against impunity in Libya</a><span class="s">Coalition for the International Criminal Court</span></div></li><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg></span><div><span class="d">February 2026</span><a class="t" href="https://www.justiceinfo.net/en/155092-gaddafis-death-last-nail-icc-coffin.html" target="_blank" rel="noopener">Gaddafi's death, the last nail in an ICC coffin</a><span class="s">JusticeInfo</span></div></li><li class="has-i"><span class="ib"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></svg></span><div><span class="d">December 2024</span><a class="t" href="https://press.un.org/en/2024/sc15938.doc.htm" target="_blank" rel="noopener">Security Council meeting on Libya, including his briefing</a><span class="s">United Nations, meetings coverage</span></div></li></ul></div></section>

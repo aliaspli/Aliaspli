@@ -164,7 +164,8 @@ p a:hover,.legal a:hover{text-decoration-color:currentColor}
 .legal .stamp{margin-top:var(--s4);font-size:var(--t-1);color:var(--mute)}
 
 /* ---------- touches: quote, dark band, footer, motion ---------- */
-body{overflow-x:clip}
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 .g>h2::before{content:"";display:block;width:var(--s4);height:2px;background:var(--acc);margin-bottom:var(--s2)}
 
 /* pull quote, label | quote on the same 23.6 | 61.8 grid */
@@ -271,3 +272,11 @@ body{overflow-x:clip}
   .nav a{display:inline-block;padding-block:var(--s2)}
 }
 .band>h2::before{background:#5a5a5a}
+/* header on small phones: one line, no wrapping */
+.me{white-space:nowrap}
+.hero .text{padding-top:var(--s4)}
+@media (max-width:40rem){
+  .top .wrap{gap:var(--s3)}
+  .nav{gap:var(--s3);font-size:.886rem}
+  .lang .ic{display:none}
+}
