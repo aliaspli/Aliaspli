@@ -39,4 +39,4 @@ When you change a fact in the biography, also update `llms.txt`.
 
 ## Contact form
 
-The form on the Contact pages posts to Web3Forms, which emails each message to the inbox its access key was created for. Put the key in `FORM_KEY` in `tools/build.py` and rebuild. The key is public by design. Until it is set, the form tells visitors to use email instead.
+The form on the Contact pages uses no outside service. Its button opens the visitor's own email app with the message filled in, addressed to the address stored (base64) in `FORM_JS` in `tools/build.py`. If no email app opens, the page offers to copy the message.

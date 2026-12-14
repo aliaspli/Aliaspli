@@ -296,10 +296,9 @@ html,body{overflow-x:hidden}
 .cf button .ic{width:1em;height:1em}
 [dir=rtl] .cf button .ic{transform:scaleX(-1)}
 .cf .status:empty{display:none}
-.cf .status{font-size:var(--t-1);padding-inline-start:var(--s3);border-inline-start:2px solid var(--ink)}
-.cf .status.err{border-color:#8a1c1c;color:#8a1c1c}
+.cf .status{display:grid;gap:var(--s2);justify-items:start;font-size:var(--t-1);padding-inline-start:var(--s3);border-inline-start:2px solid var(--ink)}
 .cf .status a{text-decoration:underline}
-.cf .hp{position:absolute;inset-inline-start:0;width:1px;height:1px;padding:0;border:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);opacity:0}
-.cf{position:relative}
+.cf .status .copy{font:inherit;color:var(--ink);background:none;border:1px solid var(--grey);padding:var(--s1) var(--s3);cursor:pointer}
+.cf .status .copy:hover{border-color:var(--ink)}
 .help .t{font-weight:500}
 @media (max-width:40rem){.cf .f2{grid-template-columns:1fr}}

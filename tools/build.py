@@ -406,7 +406,7 @@ def en_about():
     tl_html = '<ol class="tl">' + ''.join(f'<li><span class="y">{y}</span><div>' + ''.join(f'<p>{p}</p>' for p in ps) + '</div></li>' for y, ps in tl) + '</ol>'
     areas = '<ul class="inline">' + ''.join(f'<li>{a}</li>' for a in [
         'Documenting grave violations', 'the International Criminal Court', 'UN human rights mechanisms',
-        'arbitrary detention and enforced disappearance', 'freedom of expression', 'running civil society organisations']) + '</ul>'
+        'arbitrary detention and enforced disappearance', 'freedom of expression', 'leading civil society organisations', 'fundraising']) + '</ul>'
     members = items([('2026', 'Fellow', 'Royal Society of Arts (RSA), London', None),
                      ('2025', 'Member of the General Assembly', 'World Organisation Against Torture (OMCT), Geneva', None),
                      ('2024', 'Writing award', 'International Center for Transitional Justice (ICTJ)', None)], ['award', 'shield', 'pen-line'])
@@ -426,20 +426,19 @@ def en_about():
     return page('en', 'about', main)
 
 # ---------------------------------------------------------------- contact: what I can help with, and the form
-# Web3Forms access key (public by design; it only routes messages to the inbox it was created for).
-FORM_KEY = ''
-FORM_URL = 'https://api.web3forms.com/submit'
+# The form sends nothing by itself: it opens the visitor's own email app with the message filled in.
+# The address is base64 in FORM_JS (FORM_TO), out of reach of simple address scrapers.
 
 HELP = {
  'en': [('Press and media', 'Comment, background and interviews on human rights in Libya and the ICC\'s Libya cases, in Arabic or English. Written answers are the quickest.', 'newspaper'),
         ('Students and researchers', 'I answer questions for theses and research projects. Send them in writing with your deadline. Where I can, I suggest other people to talk to.', 'graduation-cap'),
         ('Talks and panels', 'Conferences, side events, webinars and university classes on Libya, documentation and international justice, online or in person.', 'mic'),
-        ('Advice for organisations', 'For NGOs, funders and researchers working on Libya: documenting violations, and working with UN human rights mechanisms and the ICC.', 'lightbulb'),
+        ('Advice for organisations', 'For human rights NGOs, especially small and new ones: leadership and strategy, fundraising and proposal writing, organisational policies and governance, documenting violations, and working with UN mechanisms and the ICC.', 'lightbulb'),
         ('Articles', 'Opinion and analysis for publications in Arabic and English.', 'pen-line')],
  'ar': [('الصحافة والإعلام', 'تعليقات ومعلومات خلفية ومقابلات عن حقوق الإنسان في ليبيا وقضايا المحكمة الجنائية الدولية المتعلقة بها، بالعربية أو الإنجليزية. الإجابات المكتوبة أسرع.', 'newspaper'),
         ('الطلاب والباحثون', 'أجيب عن أسئلة رسائل التخرج والمشاريع البحثية. أرسل أسئلتك مكتوبة مع الموعد النهائي، وأقترح عليك عند الإمكان أشخاصاً آخرين تتحدث إليهم.', 'graduation-cap'),
         ('المحاضرات والندوات', 'المؤتمرات والفعاليات الجانبية والندوات الإلكترونية والمحاضرات الجامعية عن ليبيا والتوثيق والعدالة الدولية، عن بُعد أو حضورياً.', 'mic'),
-        ('المشورة للمنظمات', 'للمنظمات والجهات المانحة والباحثين المهتمين بليبيا: توثيق الانتهاكات، والتعامل مع آليات الأمم المتحدة لحقوق الإنسان والمحكمة الجنائية الدولية.', 'lightbulb'),
+        ('المشورة للمنظمات', 'لمنظمات حقوق الإنسان، وخاصة الصغيرة والناشئة منها: القيادة والتخطيط الاستراتيجي، وجمع التمويل وكتابة المقترحات، والسياسات الداخلية والحوكمة، وتوثيق الانتهاكات، والتعامل مع آليات الأمم المتحدة والمحكمة الجنائية الدولية.', 'lightbulb'),
         ('المقالات', 'مقالات رأي وتحليلات للمنشورات العربية والإنجليزية.', 'pen-line')],
 }
 
@@ -453,13 +452,7 @@ def contact_form(lang):
     topics = [t for t, _, _ in HELP[lang]] + [L('موضوع آخر', 'Something else')]
     opts = ''.join(f'<option>{t}</option>' for t in topics)
     priv = rel(PATHS[lang]['contact'], PATHS[lang]['privacy'])
-    back = SITE + PATHS[lang]['contact'] + '?sent=1'
-    return f'''<form class="cf" id="cf" action="{FORM_URL}" method="POST" accept-charset="UTF-8" data-lang="{lang}">
-<input type="hidden" name="access_key" value="{FORM_KEY}">
-<input type="hidden" name="subject" value="aliaspli.com">
-<input type="hidden" name="from_name" value="aliaspli.com">
-<input type="hidden" name="redirect" value="{back}">
-<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    return f'''<form class="cf" id="cf" action="#" data-lang="{lang}" novalidate>
 <div class="f2">
 <label><span>{L('الاسم', 'Name')}</span><input name="name" required autocomplete="name" maxlength="120"></label>
 <label><span>{L('البريد الإلكتروني', 'Email')}</span><input type="email" name="email" required autocomplete="email" maxlength="200" dir="ltr"></label>
@@ -468,25 +461,22 @@ def contact_form(lang):
 <label><span>{L('الجهة', 'Organisation')} <small>{L('(اختياري)', '(optional)')}</small></span><input name="organisation" autocomplete="organization" maxlength="160"></label>
 <label><span>{L('الموضوع', 'Topic')}</span><select name="topic" required><option value="">{L('اختر موضوعاً', 'Choose one')}</option>{opts}</select></label>
 </div>
-<label><span>{L('الرسالة', 'Message')}</span><textarea name="message" rows="7" required maxlength="5000"></textarea></label>
-<p class="fine">{L('لا تكتب هنا تفاصيل الحالات أو أسماء الضحايا أو الشهود. تصل رسالتك إليّ عبر خدمة Web3Forms، وتفاصيل ذلك في', 'Please leave out case details and the names of victims or witnesses. Your message reaches me through the Web3Forms service, as the')} <a href="{priv}">{L('إشعار الخصوصية', 'privacy notice')}</a>{L('.', ' explains.')}</p>
-<button type="submit">{ic('send')}<span>{L('إرسال', 'Send message')}</span></button>
-<p class="status" role="status" aria-live="polite"></p>
+<label><span>{L('الرسالة', 'Message')}</span><textarea name="message" rows="7" required maxlength="4000"></textarea></label>
+<p class="fine">{L('يفتح الزر تطبيق البريد لديك والرسالة جاهزة، ولا يُرسل شيء قبل أن ترسلها أنت. لا تكتب تفاصيل الحالات أو أسماء الضحايا أو الشهود. التفاصيل في', 'The button opens your email app with the message ready, and nothing is sent until you send it. Please leave out case details and the names of victims or witnesses. See the')} <a href="{priv}">{L('إشعار الخصوصية', 'privacy notice')}</a>.</p>
+<button type="submit">{ic('send')}<span>{L('أرسل عبر البريد', 'Send by email')}</span></button>
+<div class="status" role="status" aria-live="polite"></div>
 </form>'''
 
 FORM_JS = '''<script>
-(function(){var f=document.getElementById('cf');if(!f)return;var ar=f.dataset.lang==='ar',st=f.querySelector('.status'),b=f.querySelector('button');
-var M=ar?{sending:'جارٍ الإرسال…',ok:'وصلتني رسالتك، شكراً لك. سأرد عليك قريباً.',err:'تعذّر إرسال الرسالة. راسلني مباشرة على ',off:'النموذج غير مفعّل بعد. راسلني مباشرة على '}:{sending:'Sending…',ok:'Thank you. Your message has reached me and I will reply soon.',err:'The message could not be sent. Please email me directly at ',off:'The form is not active yet. Please email me directly at '};
-var mail=atob('aW5mb0BhbGlhc3BsaS5tZQ==');
-function say(t,cls,withMail){st.className='status '+(cls||'');st.textContent=t;if(withMail){var a=document.createElement('a');a.href='mailto:'+mail;a.textContent=mail;st.appendChild(a);st.appendChild(document.createTextNode('.'))}}
-if(/[?&]sent=1/.test(location.search))say(M.ok,'ok');
+(function(){var f=document.getElementById('cf');if(!f)return;var ar=f.dataset.lang==='ar',st=f.querySelector('.status'),to=atob('aW5mb0BhbGlhc3BsaS5tZQ==');
+var M=ar?{open:'سيفتح تطبيق البريد لديك والرسالة جاهزة للإرسال. إن لم يُفتح، انسخ الرسالة وأرسلها إلى ',to:'إلى',sub:'العنوان',copy:'نسخ الرسالة',copied:'نُسخت الرسالة',k:['الاسم','البريد','الجهة','الموضوع']}:{open:'Your email app should now be open with the message ready to send. If it did not open, copy the message and send it to ',copy:'Copy message',copied:'Copied',k:['Name','Email','Organisation','Topic'],to:'To',sub:'Subject'};
 f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;
-if(!f.access_key.value){say(M.off,'err',true);return}
-var d=Object.fromEntries(new FormData(f));delete d.redirect;d.subject='aliaspli.com | '+d.topic+' | '+d.name;d.replyto=d.email;
-b.disabled=true;say(M.sending);
-fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
-.then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();say(M.ok,'ok')}else{say(M.err,'err',true)}})
-.catch(function(){say(M.err,'err',true)}).finally(function(){b.disabled=false})})})();
+var v=function(n){return f.elements[n].value.trim()};
+var subj='aliaspli.com | '+v('topic')+' | '+v('name');
+var body=M.k[0]+': '+v('name')+'\\n'+M.k[1]+': '+v('email')+'\\n'+(v('organisation')?M.k[2]+': '+v('organisation')+'\\n':'')+M.k[3]+': '+v('topic')+'\\n\\n'+v('message');
+location.href='mailto:'+to+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+st.textContent='';var p=document.createElement('p');p.appendChild(document.createTextNode(M.open));var a=document.createElement('a');a.href='mailto:'+to;a.textContent=to;p.appendChild(a);p.appendChild(document.createTextNode('.'));st.appendChild(p);
+var c=document.createElement('button');c.type='button';c.className='copy';c.textContent=M.copy;c.onclick=function(){var t=M.to+': '+to+'\\n'+M.sub+': '+subj+'\\n\\n'+body;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent=M.copied}).catch(function(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');c.textContent=M.copied}catch(_){}x.remove()})};st.appendChild(c)})})();
 </script>'''
 
 def contact_rows(lang):
@@ -514,11 +504,11 @@ def en_contact():
 
 PRIV_EN = [
  ('Who is responsible', 'aliaspli.com is the personal website of Ali Alaspli (also known as Ali Omar), who lives in the United Kingdom. He is the controller of any personal data described here under the UK General Data Protection Regulation and the Data Protection Act 2018. You can send questions about this notice to <a href="#" data-c="personal" rel="nofollow">…</a>.'),
- ('What the site collects', 'Browsing the site collects nothing. There are no cookies, analytics, tracking pixels or advertising. The site loads its fonts and images from its own server, so a visit sends no requests to other companies. The only exception is the contact form, and only when you press Send.'),
- ('Contact form', 'The form sends what you type (your name, email address, organisation, topic and message) to Web3Forms, a form service that emails it to me. Web3Forms operates from India and uses providers including Amazon Web Services and Cloudflare. It may check your email and IP address with spam-filtering services, and it may keep submissions for up to three years, under its own <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">privacy policy</a> and <a href="https://web3forms.com/dpa" target="_blank" rel="noopener">data processing agreement</a>. If you prefer that your message does not pass through this service, email me directly.'),
+ ('What the site collects', 'Nothing. There are no cookies, analytics, tracking pixels or advertising. The site loads its fonts and images from its own server, so a visit sends no requests to other companies.'),
+ ('Contact form', 'The contact form does not send anything by itself. When you press the button, it opens your own email app with your message filled in, and nothing leaves your device until you send that email. The section below then applies.'),
  ('Hosting', 'GitHub Pages, a service of GitHub, Inc., hosts the site. To deliver pages and protect its service, GitHub may log technical data such as your IP address, under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">privacy statement</a>. I have no access to that data.'),
- ('If you contact me', 'If you write by email, WhatsApp or the contact form, I receive your name, contact details and whatever you send. I use it only to read and answer your message and to keep a record of our correspondence, on the basis of my legitimate interest in replying (Article 6(1)(f) UK GDPR). I do not sell, rent or publish it, and I share it only with your agreement or where the law requires. I keep correspondence for as long as that purpose needs and then delete it. The terms of WhatsApp (Meta) also apply to messages sent through it.'),
- ('Sensitive information', 'Please do not send details of human rights violations, the identities of victims or witnesses, or other sensitive personal data through these channels. Ordinary email and web forms are not secure enough for that. To report a case in Libya, contact Libya Crimes Watch through <a href="https://lcw.ngo/en/" target="_blank" rel="noopener">lcw.ngo</a>. If you send sensitive information anyway, you do so at your own risk, although I will handle it with care.'),
+ ('If you contact me', 'If you write to me by email (including through the contact form) or WhatsApp, I receive your name, contact details and whatever you send. I use it only to read and answer your message and to keep a record of our correspondence, on the basis of my legitimate interest in replying (Article 6(1)(f) UK GDPR). I do not sell, rent or publish it, and I share it only with your agreement or where the law requires. I keep correspondence for as long as that purpose needs and then delete it. The terms of WhatsApp (Meta) also apply to messages sent through it.'),
+ ('Sensitive information', 'Please do not send details of human rights violations, the identities of victims or witnesses, or other sensitive personal data through these channels. Ordinary email is not secure enough for that. To report a case in Libya, contact Libya Crimes Watch through <a href="https://lcw.ngo/en/" target="_blank" rel="noopener">lcw.ngo</a>. If you send sensitive information anyway, you do so at your own risk, although I will handle it with care.'),
  ('Your rights', 'You can ask to see the personal data I hold about you, and ask me to correct it, delete it or limit its use. You can also object to how I use it. I will answer within one month. If you are not satisfied, you can complain to the Information Commissioner\'s Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.'),
  ('Content and liability', 'The views on this site and in my writing are my own and do not necessarily represent Libya Crimes Watch or any other organisation unless stated. The content is general information. It may change without notice and is not legal advice. As far as the law allows, I accept no liability for loss arising from use of this site or of sites it links to, and I am not responsible for the content or privacy practices of external websites.'),
  ('Copyright', 'Text and photographs on this site are © Ali Alaspli unless stated otherwise. You may quote short extracts with clear attribution and a link to the page. Any other reproduction, including of the photographs, needs my written permission. The name and reports of Libya Crimes Watch belong to that organisation. Search engines and AI services may index and summarise the site if they attribute it correctly.'),
@@ -526,11 +516,11 @@ PRIV_EN = [
 ]
 PRIV_AR = [
  ('الجهة المسؤولة', 'aliaspli.com هو الموقع الشخصي لعلي العسبلي (المعروف أيضاً باسم علي عمر)، المقيم في المملكة المتحدة، وهو المتحكم في أي بيانات شخصية يرد ذكرها هنا وفق اللائحة العامة لحماية البيانات في المملكة المتحدة وقانون حماية البيانات لعام 2018. ويمكن إرسال الأسئلة عن هذا الإشعار إلى <a href="#" data-c="personal" rel="nofollow">…</a>.'),
- ('ما يجمعه الموقع', 'لا يجمع الموقع أي بيانات أثناء التصفح. ليس فيه ملفات تعريف ارتباط (cookies) ولا أدوات تحليل أو تتبع ولا إعلانات. يحمّل الموقع خطوطه وصوره من خادمه، فلا ترسل زيارتك أي طلب إلى شركات أخرى. الاستثناء الوحيد نموذج التواصل، وعند الضغط على زر الإرسال فقط.'),
- ('نموذج التواصل', 'يرسل النموذج ما تكتبه فيه (اسمك وبريدك الإلكتروني والجهة والموضوع والرسالة) إلى Web3Forms، وهي خدمة نماذج ترسله إليّ بالبريد الإلكتروني. تعمل Web3Forms من الهند وتستعين بمزوّدين منهم Amazon Web Services وCloudflare. وقد تفحص بريدك الإلكتروني وعنوان IP لدى خدمات مكافحة الرسائل المزعجة، وقد تحتفظ بالرسائل مدة تصل إلى ثلاث سنوات، وفق <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">سياسة الخصوصية</a> و<a href="https://web3forms.com/dpa" target="_blank" rel="noopener">اتفاقية معالجة البيانات</a> لديها. وإن كنت تفضّل ألا تمر رسالتك بهذه الخدمة، فراسلني بالبريد الإلكتروني مباشرة.'),
+ ('ما يجمعه الموقع', 'لا شيء. ليس في الموقع ملفات تعريف ارتباط (cookies) ولا أدوات تحليل أو تتبع ولا إعلانات. يحمّل الموقع خطوطه وصوره من خادمه، فلا ترسل زيارتك أي طلب إلى شركات أخرى.'),
+ ('نموذج التواصل', 'لا يرسل نموذج التواصل شيئاً بنفسه. عند الضغط على الزر يفتح تطبيق البريد لديك والرسالة مكتوبة فيه، ولا يخرج شيء من جهازك حتى ترسل البريد بنفسك. وبعدها ينطبق ما في الفقرة التالية.'),
  ('الاستضافة', 'الموقع مستضاف على GitHub Pages التابعة لشركة GitHub, Inc. وقد تسجّل GitHub بيانات تقنية مثل عنوان IP لتقديم الصفحات وحماية خدمتها، وفق <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">بيان الخصوصية لديها</a>. لا أطّلع على هذه البيانات.'),
- ('عند مراسلتي', 'إذا راسلتني بالبريد الإلكتروني أو واتساب أو نموذج التواصل، يصلني اسمك وبيانات التواصل معك وما ترسله. أستخدم ذلك فقط لقراءة رسالتك والرد عليها والاحتفاظ بسجل المراسلات، استناداً إلى مصلحتي المشروعة في الرد (المادة 6(1)(و) من اللائحة). لا أبيع هذه البيانات ولا أؤجرها ولا أنشرها، ولا أشاركها إلا بموافقتك أو إذا ألزمني القانون. أحتفظ بالمراسلات ما دامت لازمة لهذا الغرض ثم أحذفها. وتخضع رسائل واتساب أيضاً لشروط واتساب (Meta).'),
- ('المعلومات الحساسة', 'أرجو ألا ترسل عبر هذه القنوات تفاصيل انتهاكات حقوق الإنسان أو هويات الضحايا والشهود أو أي بيانات شخصية حساسة، فالبريد الإلكتروني العادي ونماذج المواقع ليست آمنة بما يكفي لذلك. للإبلاغ عن حالة في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a>. وإذا أرسلت معلومات حساسة رغم ذلك فأنت تتحمل مخاطر إرسالها، مع أني سأتعامل معها بعناية.'),
+ ('عند مراسلتي', 'إذا راسلتني بالبريد الإلكتروني (ومنه نموذج التواصل) أو واتساب، يصلني اسمك وبيانات التواصل معك وما ترسله. أستخدم ذلك فقط لقراءة رسالتك والرد عليها والاحتفاظ بسجل المراسلات، استناداً إلى مصلحتي المشروعة في الرد (المادة 6(1)(و) من اللائحة). لا أبيع هذه البيانات ولا أؤجرها ولا أنشرها، ولا أشاركها إلا بموافقتك أو إذا ألزمني القانون. أحتفظ بالمراسلات ما دامت لازمة لهذا الغرض ثم أحذفها. وتخضع رسائل واتساب أيضاً لشروط واتساب (Meta).'),
+ ('المعلومات الحساسة', 'أرجو ألا ترسل عبر هذه القنوات تفاصيل انتهاكات حقوق الإنسان أو هويات الضحايا والشهود أو أي بيانات شخصية حساسة، فالبريد الإلكتروني العادي ليس آمناً بما يكفي لذلك. للإبلاغ عن حالة في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a>. وإذا أرسلت معلومات حساسة رغم ذلك فأنت تتحمل مخاطر إرسالها، مع أني سأتعامل معها بعناية.'),
  ('حقوقك', 'يحق لك طلب الاطلاع على بياناتك الشخصية التي أحتفظ بها، وطلب تصحيحها أو حذفها أو تقييد استخدامها، والاعتراض على طريقة استخدامها. سأرد خلال شهر واحد. وإذا لم تكن راضياً، يمكنك تقديم شكوى إلى مكتب مفوض المعلومات البريطاني عبر <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.'),
  ('المحتوى وحدود المسؤولية', 'الآراء المنشورة في هذا الموقع وفي كتاباتي آرائي الشخصية، ولا تمثّل بالضرورة منظمة رصد الجرائم في ليبيا أو أي جهة أخرى ما لم يُذكر ذلك. المحتوى للمعلومات العامة، وقد يتغيّر دون إشعار، وليس استشارة قانونية. وفي الحدود التي يسمح بها القانون، لا أتحمل مسؤولية أي خسارة تنتج عن استخدام هذا الموقع أو المواقع المرتبطة به، ولست مسؤولاً عن محتوى المواقع الخارجية أو ممارساتها في الخصوصية.'),
  ('حقوق النشر', 'النصوص والصور في هذا الموقع محفوظة الحقوق لعلي العسبلي ما لم يُذكر غير ذلك. يجوز اقتباس مقاطع قصيرة مع نسبتها بوضوح ووضع رابط إلى الصفحة، وأي استخدام آخر، بما فيه الصور، يحتاج إذناً كتابياً. اسم منظمة رصد الجرائم في ليبيا وتقاريرها ملك للمنظمة. ويجوز لمحركات البحث وخدمات الذكاء الاصطناعي فهرسة الموقع وتلخيصه بشرط نسبة المحتوى إلى مصدره بوضوح.'),
@@ -600,7 +590,7 @@ def ar_about():
     tl_html = '<ol class="tl">' + ''.join(f'<li><span class="y">{y}</span><div>' + ''.join(f'<p>{p}</p>' for p in ps) + '</div></li>' for y, ps in tl) + '</ol>'
     areas = '<ul class="inline">' + ''.join(f'<li>{a}</li>' for a in [
         'توثيق الانتهاكات الجسيمة', 'المحكمة الجنائية الدولية', 'آليات الأمم المتحدة لحقوق الإنسان',
-        'الاعتقال التعسفي والإخفاء القسري', 'حرية التعبير', 'إدارة منظمات المجتمع المدني']) + '</ul>'
+        'الاعتقال التعسفي والإخفاء القسري', 'حرية التعبير', 'قيادة منظمات المجتمع المدني', 'جمع التمويل']) + '</ul>'
     members = items([('2026', 'زميل', 'الجمعية الملكية للفنون، لندن', None),
                      ('2025', 'عضو الجمعية العامة', 'المنظمة العالمية لمناهضة التعذيب (OMCT)، جنيف', None),
                      ('2024', 'جائزة كتابة', 'المركز الدولي للعدالة الانتقالية (ICTJ)', None)], ['award', 'shield', 'pen-line'])
