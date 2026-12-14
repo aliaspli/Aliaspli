@@ -91,7 +91,7 @@ T = {
  'ar': dict(dir='rtl', locale='ar_LY', name='علي العسبلي', skip='انتقل إلى المحتوى', other='English',
             menu=[('home', 'الرئيسية'), ('about', 'التعريف'), ('work', 'أعمال'), ('contact', 'التواصل')],
             foot=[('about', 'التعريف'), ('work', 'أعمال'), ('contact', 'التواصل'), ('privacy', 'الخصوصية')],
-            lcw='https://lcw.ngo/', lcwname='رصد الجرائم في ليبيا'),
+            lcw='https://lcw.ngo/', lcwname='منظمة رصد الجرائم في ليبيا'),
 }
 META = {
  ('en','work'): ('Work | Ali Alaspli (Ali Omar)',
@@ -105,7 +105,7 @@ META = {
  ('en','contact'): ('Contact | Ali Alaspli', 'How to reach Ali Alaspli (Ali Omar): email, WhatsApp and his profiles on LinkedIn, X, Bluesky and other platforms.'),
  ('en','privacy'): ('Privacy and legal notice | Ali Alaspli', 'Privacy policy and legal notice for aliaspli.com, the personal website of Ali Alaspli.'),
  ('ar','home'): ('علي العسبلي (علي عمر) | مدافع ليبي عن حقوق الإنسان',
-   'علي العسبلي (علي عمر)، مدافع ليبي عن حقوق الإنسان وكاتب وسجين رأي سابق، مؤسس منظمة رصد الجرائم في ليبيا ومديرها، ويقيم في المملكة المتحدة.'),
+   'علي العسبلي (علي عمر)، مدافع ليبي عن حقوق الإنسان وكاتب وسجين رأي سابق، مؤسس ومدير منظمة رصد الجرائم في ليبيا، ويقيم في المملكة المتحدة.'),
  ('ar','about'): ('التعريف بعلي العسبلي (علي عمر)',
    'سيرة علي العسبلي (علي عمر): العمل الحقوقي في ليبيا منذ 2011، ومنظمة رصد الجرائم في ليبيا، ومجلس الأمن والمحكمة الجنائية الدولية، والكتابة.'),
  ('ar','contact'): ('التواصل | علي العسبلي', 'طرق التواصل مع علي العسبلي (علي عمر): البريد الإلكتروني وواتساب وحساباته على LinkedIn وX وBluesky وغيرها.'),
@@ -131,7 +131,7 @@ def ext(url, text):
     return f'<a href="{url}" target="_blank" rel="noopener me">{text}</a>'
 
 MEDIA_EN = "<div class=\"biobox\"><p class=\"label\">Short, about 50 words</p><p>Ali Alaspli (also known as Ali Omar) is a Libyan human rights defender and writer, and the founder and director of Libya Crimes Watch. A former prisoner of conscience, he has documented abuses in Libya since 2011 and briefed the UN Security Council in 2024. He lives in the United Kingdom.</p></div><div class=\"biobox\"><p class=\"label\">Medium, about 150 words</p><p>Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender, researcher and writer. He is the founder and director of Libya Crimes Watch (LCW), which he set up in 2019, and he lives in the United Kingdom.</p><p>He began documenting abuses in eastern Libya in 2011. In 2016 he was abducted and held for 120 days in Qarnada military prison because he had criticised armed groups in public.</p><p>He briefed the UN Security Council on Libya in December 2024 and has delivered civil society statements at the ICC Assembly of States Parties and at Libya's Universal Periodic Review. He writes in Arabic and English for Al Jazeera, Al-Araby Al-Jadeed, Arabi21 and the Ceasefire Centre for Civilian Rights. He sits on the General Assembly of the World Organisation Against Torture (OMCT) and is a Fellow of the Royal Society of Arts.</p></div>"
-MEDIA_AR = "<div class=\"biobox\"><p class=\"label\">مختصرة</p><p>علي العسبلي (علي عمر) مدافع ليبي عن حقوق الإنسان وكاتب، ومؤسس منظمة رصد الجرائم في ليبيا ومديرها. سجين رأي سابق، يوثّق الانتهاكات في ليبيا منذ عام 2011، وقدّم إحاطة أمام مجلس الأمن الدولي عام 2024. يقيم في المملكة المتحدة.</p></div><div class=\"biobox\"><p class=\"label\">متوسطة</p><p>علي العسبلي، المعروف أيضاً باسم علي عمر، مدافع ليبي عن حقوق الإنسان وباحث وكاتب. وهو مؤسس منظمة رصد الجرائم في ليبيا («رصد») ومديرها منذ تأسيسها عام 2019، ويقيم في المملكة المتحدة.</p><p>بدأ توثيق الانتهاكات في شرق ليبيا عام 2011. وفي عام 2016 اختُطف واحتُجز مئة وعشرين يوماً في سجن قرنادة العسكري بسبب انتقاده العلني للجماعات المسلحة.</p><p>قدّم إحاطة أمام مجلس الأمن الدولي حول ليبيا في ديسمبر 2024، وألقى بيانات باسم منظمات المجتمع المدني أمام جمعية الدول الأطراف في نظام روما الأساسي وفي الاستعراض الدوري الشامل لليبيا. يكتب بالعربية والإنجليزية في الجزيرة والعربي الجديد وعربي21 ومدونة مركز Ceasefire للحقوق المدنية. وهو عضو في الجمعية العامة للمنظمة العالمية لمناهضة التعذيب (OMCT)، وزميل في الجمعية الملكية للفنون.</p></div>"
+MEDIA_AR = "<div class=\"biobox\"><p class=\"label\">نبذة مختصرة</p><p>علي العسبلي (علي عمر) مدافع ليبي عن حقوق الإنسان وكاتب، ومؤسس ومدير منظمة رصد الجرائم في ليبيا. سجين رأي سابق، يوثّق الانتهاكات في ليبيا منذ عام 2011، وقدّم إحاطة أمام مجلس الأمن الدولي عام 2024. يقيم في المملكة المتحدة.</p></div><div class=\"biobox\"><p class=\"label\">نبذة متوسطة</p><p>علي العسبلي، المعروف أيضاً باسم علي عمر، مدافع ليبي عن حقوق الإنسان وباحث وكاتب. وهو مؤسس ومدير منظمة رصد الجرائم في ليبيا («رصد») منذ عام 2019، ويقيم في المملكة المتحدة.</p><p>بدأ توثيق الانتهاكات في شرق ليبيا عام 2011. وفي عام 2016 اختُطف واحتُجز 120 يوماً في سجن قرنادة العسكري بسبب انتقاده العلني للجماعات المسلحة.</p><p>قدّم إحاطة أمام مجلس الأمن الدولي بشأن ليبيا في ديسمبر 2024، وألقى بيانات باسم منظمات المجتمع المدني أمام جمعية الدول الأطراف في نظام روما الأساسي وفي الاستعراض الدوري الشامل لليبيا. يكتب بالعربية والإنجليزية في الجزيرة والعربي الجديد وعربي21 وموقع مركز Ceasefire للحقوق المدنية. وهو عضو في الجمعية العامة للمنظمة العالمية لمناهضة التعذيب (OMCT)، وزميل في الجمعية الملكية للفنون.</p></div>"
 
 # ---------------------------------------------------------------- work data (one source for both languages)
 UNSC_EN = 'https://lcw.ngo/en/wp-content/uploads/sites/2/2024/12/Libya-Crimes-Watch-Briefing-in-the-UNSC-1.pdf'
@@ -149,32 +149,32 @@ PUB = {  # publisher names in both languages
  'aj': ('Al Jazeera', 'الجزيرة'), 'a21': ('Arabi21', 'عربي21'), 'minbar': ('Minbar Libya', 'منبر ليبيا'),
  'omct': ('World Organisation Against Torture (OMCT)', 'المنظمة العالمية لمناهضة التعذيب (OMCT)'),
  'unsc': ('UN Security Council, New York', 'مجلس الأمن الدولي، نيويورك'),
- 'asp': ('ICC Assembly of States Parties, 22nd session, New York', 'جمعية الدول الأطراف في نظام روما الأساسي، الدورة 22، نيويورك'),
+ 'asp': ('ICC Assembly of States Parties, 22nd session, New York', 'الدورة الثانية والعشرون لجمعية الدول الأطراف في نظام روما الأساسي، نيويورك'),
  'upr': ('UPR pre-session on Libya, Geneva', 'الجلسة التمهيدية للاستعراض الدوري الشامل لليبيا، جنيف'),
  'icj': ('International Commission of Jurists and Libya Crimes Watch', 'اللجنة الدولية للحقوقيين ومنظمة رصد الجرائم في ليبيا'),
  'lcw': ('Libya Crimes Watch', 'منظمة رصد الجرائم في ليبيا'),
  'cicc': ('Coalition for the International Criminal Court', 'التحالف من أجل المحكمة الجنائية الدولية'),
  'ji': ('JusticeInfo', 'JusticeInfo'), 'un': ('United Nations, meetings coverage', 'الأمم المتحدة، التغطية الصحفية للاجتماعات'),
- 'an': ('Arab News', 'عرب نيوز'), 'rsa': ('Royal Society of Arts, London', 'الجمعية الملكية للفنون، لندن'),
+ 'an': ('Arab News', 'عرب نيوز'), 'rsa': ('London', 'لندن'),
 }
 # kind: article = his own writing; statement = delivered by him; report = institutional (LCW); press = coverage of his work
 WORK = [
- dict(id='rsa', date='2026-12', kind='honour', lang='en', t_en='Fellow of the Royal Society of Arts', t_ar='زمالة الجمعية الملكية للفنون', pub='rsa', url=None),
+ dict(id='rsa', date='2026-12', kind='honour', lang='en', t_en='Fellow of the Royal Society of Arts (FRSA)', t_ar='زمالة الجمعية الملكية للفنون (FRSA)', pub='rsa', url=None),
  dict(id='icj', date='2026-06', kind='report', lang='en', t_en='The Cost of EU-Libya Migration Cooperation', t_ar='كلفة تعاون الاتحاد الأوروبي مع ليبيا في ملف الهجرة', pub='icj', url=ICJ, note_en='Available in English and Arabic', note_ar='متاح بالعربية والإنجليزية'),
  dict(id='mitiga', date='2026-05-26', kind='article', lang='en', t_en="From Mitiga to The Hague: What does the El Hishri case mean for Libya's victims?", pub='cf', url=CF_MITIGA),
  dict(id='aj-may', date='2026-05-19', kind='article', lang='ar', t_ar='الهيشري في لاهاي.. بداية سقوط الإفلات من العقاب في ليبيا', pub='aj', url=AJ_MAY),
- dict(id='cicc-may', date='2026-05', kind='press', lang='en', t_en='Khaled Mohamed Ali El Hishri confirmation of charges hearing to open before the ICC: a long-awaited step in the fight against impunity in Libya', pub='cicc', url=CICC_HISHRI, note_en='Quoted', note_ar='تصريح له'),
+ dict(id='cicc-may', date='2026-05', kind='press', lang='en', t_en='Khaled Mohamed Ali El Hishri confirmation of charges hearing to open before the ICC: a long-awaited step in the fight against impunity in Libya', pub='cicc', url=CICC_HISHRI, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
  dict(id='annual', date='2026-04-08', kind='report', lang='en', t_en='Libya: Division Entrenches Violations and Undermines Accountability', t_ar='ليبيا: الانقسام يكرّس الانتهاكات ويقوّض المحاسبة', pub='lcw', url=LCW_ANNUAL_EN, url_ar=LCW_ANNUAL_AR, note_en='Annual report for 2025', note_ar='التقرير السنوي لعام 2025'),
  dict(id='minbar', date='2026-02-22', kind='article', lang='en', t_en='Why Power Fears Civil Society in Libya', pub='minbar', url=MINBAR),
  dict(id='cf-feb', date='2026-02-14', kind='article', lang='en', t_en='Assassinating justice in Libya', pub='cf', url=CF_ASSASS),
  dict(id='aj-feb', date='2026-02-10', kind='article', lang='ar', t_ar='قتل المطلوبين واغتيال العدالة في ليبيا', pub='aj', url=AJ_FEB),
- dict(id='ji', date='2026-02', kind='press', lang='en', t_en="Gaddafi's death, the last nail in an ICC coffin", pub='ji', url=JINFO, note_en='Quoted', note_ar='تصريح له'),
- dict(id='cicc-jan', date='2026-01-06', kind='press', lang='en', t_en='The ICC, Non-Cooperation and the Cost of Impunity in Libya: Lessons from 2025', pub='cicc', url=CICC, note_en='Quoted', note_ar='تصريح له'),
- dict(id='upr', date='2025-08-26', kind='statement', lang='en', t_en="Oral statement on Libya's human rights record", t_ar='بيان شفهي حول سجل ليبيا في حقوق الإنسان', pub='upr', url=UPR, url_ar=UPR_AR, note_en='Delivered on behalf of LCW', note_ar='ألقاه باسم «رصد»'),
- dict(id='unsc', date='2024-12-16', kind='statement', lang='en', t_en='Briefing on the situation in Libya', t_ar='إحاطة حول الوضع في ليبيا', pub='unsc', url=UNSC_EN, url_ar=UNSC_AR, note_en='Delivered on behalf of LCW', note_ar='ألقاها باسم «رصد»'),
+ dict(id='ji', date='2026-02', kind='press', lang='en', t_en="Gaddafi's death, the last nail in an ICC coffin", pub='ji', url=JINFO, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
+ dict(id='cicc-jan', date='2026-01-06', kind='press', lang='en', t_en='The ICC, Non-Cooperation and the Cost of Impunity in Libya: Lessons from 2025', pub='cicc', url=CICC, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
+ dict(id='upr', date='2025-08-26', kind='statement', lang='en', t_en="Oral statement on Libya's human rights record", t_ar='مداخلة شفهية عن سجل ليبيا في حقوق الإنسان', pub='upr', url=UPR, url_ar=UPR_AR, note_en='Delivered on behalf of LCW', note_ar='ألقيتها باسم «رصد»'),
+ dict(id='unsc', date='2024-12-16', kind='statement', lang='en', t_en='Briefing on the situation in Libya', t_ar='إحاطة عن الوضع في ليبيا', pub='unsc', url=UNSC_EN, url_ar=UNSC_AR, note_en='Delivered on behalf of LCW', note_ar='قدّمتها باسم «رصد»'),
  dict(id='un-press', date='2024-12-16', kind='press', lang='en', t_en='Security Council meeting on Libya (SC/15938)', pub='un', url=UNPRESS),
  dict(id='an', date='2024-12', kind='press', lang='en', t_en='UN must put justice for torture victims in Libya ahead of election plans, Security Council told', pub='an', url=ARABNEWS),
- dict(id='asp22', date='2023-12-07', kind='statement', lang='en', t_en='General debate statement of LCW, Lawyers for Justice in Libya and partner organisations', t_ar='بيان «رصد» ومحامون من أجل العدالة في ليبيا ومنظمات شريكة في المناقشة العامة', pub='asp', url=ASP22, note_en='Delivered on behalf of the organisations', note_ar='ألقاه باسم المنظمات'),
+ dict(id='asp22', date='2023-12-07', kind='statement', lang='en', t_en='General debate statement of LCW, Lawyers for Justice in Libya and partner organisations', t_ar='كلمة «رصد» ومنظمة «محامون من أجل العدالة في ليبيا» ومنظمات شريكة في المناقشة العامة', pub='asp', url=ASP22, note_en='Delivered on behalf of the organisations', note_ar='ألقيتها باسم المنظمات'),
  dict(id='omct', date='2023', kind='article', lang='en', t_en='Libya: call for justice for enforced disappearance victims', pub='omct', url=OMCT),
 ]
 WORK_BY_ID = {w['id']: w for w in WORK}
@@ -204,7 +204,7 @@ def work_items(ids, lang, show_lang=False):
         meta = [PUB[w['pub']][1 if ar else 0]]
         note = w.get('note_ar' if ar else 'note_en')
         if note: meta.append(note)
-        if (show_lang or doc_lang != lang) and not (note and ('English' in note or 'بالعربية' in note)):
+        if url and (show_lang or doc_lang != lang) and not (note and ('English' in note or 'بالعربية' in note)):
             meta.append(LANGNAME[doc_lang][1 if ar else 0])
         kind = KIND[w['kind']]
         d = f'{fdate(w["date"], lang)}<span class="k"> · {kind[1] if ar else kind[0]}</span>'
@@ -229,7 +229,7 @@ def person(lang):
                 "width": 854, "height": 1382, "caption": "Ali Alaspli at the United Nations Office at Geneva, 2026"},
       "hasOccupation": [{"@type": "Occupation", "name": "Human rights defender"}, {"@type": "Occupation", "name": "Writer"}],
       "description": "Ali Alaspli, also known as Ali Omar, is a Libyan human rights defender, researcher and writer, and a former prisoner of conscience. He is the founder and director of Libya Crimes Watch (LCW), which he set up in 2019. He lives in the United Kingdom.",
-      "jobTitle": "المؤسس والمدير" if ar else "Founder and Director",
+      "jobTitle": "مؤسس ومدير" if ar else "Founder and Director",
       "worksFor": {"@type": ["Organization", "NGO"], "@id": "https://lcw.ngo/#organization",
                    "name": "منظمة رصد الجرائم في ليبيا" if ar else "Libya Crimes Watch",
                    "alternateName": ["Libya Crimes Watch", "LCW"] if ar else ["LCW", "رصد الجرائم في ليبيا"],
@@ -356,8 +356,8 @@ def page(lang, key, main, script=False):
 def en_home():
     cur = ''
     recent = work_items(['rsa', 'icj', 'mitiga', 'annual', 'minbar'], 'en')
-    lcw = '''<div class="prose"><p>I founded Libya Crimes Watch in 2019 and still lead it. It is an independent, survivor-led organisation registered in the United Kingdom, and its field researchers document grave violations across Libya.</p>
-<p>The organisation's reports and figures, and its channels for reporting a case, are on its own website.</p>
+    lcw = '''<div class="prose"><p>Libya Crimes Watch is an independent organisation registered in the United Kingdom and led by survivors of grave abuses. Its field researchers document violations across Libya.</p>
+<p>Its reports and figures, and the way to report a case, are on its own website.</p>
 </div>
 <p class="more"><a href="https://lcw.ngo/en/" target="_blank" rel="noopener">lcw.ngo''' + OUTARR() + '''</a></p>'''
     writing = items([
@@ -427,9 +427,9 @@ def en_about():
 def contact_rows(lang):
     ar = lang == 'ar'
     direct = pairs([
-      (ic('mail') + ('بريد العمل' if ar else 'Work email'), f'<a href="#" data-c="work" rel="nofollow">…</a><small>{"منظمة رصد الجرائم في ليبيا والإعلام" if ar else "Libya Crimes Watch and media"}</small>'),
+      (ic('mail') + ('بريد العمل' if ar else 'Work email'), f'<a href="#" data-c="work" rel="nofollow">…</a><small>{"شؤون منظمة رصد الجرائم في ليبيا والإعلام" if ar else "Libya Crimes Watch and media"}</small>'),
       (ic('at-sign') + ('البريد الشخصي' if ar else 'Personal email'), f'<a href="#" data-c="personal" rel="nofollow">…</a><small>{"كل ما لا يتعلق بالمنظمة" if ar else "Everything else"}</small>'),
-      (ic('whatsapp', True) + ('واتساب' if ar else 'WhatsApp'), f'<a href="#" data-c="wa" rel="nofollow">…</a><small>{"رسائل فقط" if ar else "Messages only"}</small>'),
+      (ic('whatsapp', True) + ('واتساب' if ar else 'WhatsApp'), f'<a href="#" data-c="wa" rel="nofollow">…</a><small>{"رقم العمل، للرسائل فقط" if ar else "Work number, messages only"}</small>'),
     ])
     prof = pairs([(SOC_ICON[le] + (la if ar else le), ext(u, s)) for le, la, u, s in PROFILES])
     return direct, prof
@@ -457,14 +457,14 @@ PRIV_EN = [
  ('Changes and governing law', 'I may update this notice. The date below shows the latest version. The law of England and Wales governs it. If the English and Arabic versions differ, the English version applies.'),
 ]
 PRIV_AR = [
- ('الجهة المسؤولة', 'aliaspli.com هو الموقع الشخصي لعلي العسبلي (المعروف أيضاً باسم علي عمر)، المقيم في المملكة المتحدة، وهو المتحكم في أي بيانات شخصية يرد ذكرها هنا وفق اللائحة العامة لحماية البيانات في المملكة المتحدة وقانون حماية البيانات لعام 2018. يمكن إرسال الأسئلة حول هذا الإشعار إلى <a href="#" data-c="personal" rel="nofollow">…</a>.'),
- ('ما يجمعه الموقع', 'لا شيء بشكل مباشر. لا توجد ملفات تعريف ارتباط (cookies) ولا أدوات تحليل أو تتبع أو إعلانات أو نماذج. يحمّل الموقع خطوطه وصوره من خادمه، فلا ترسل زيارتك أي طلب إلى شركات أخرى.'),
- ('الاستضافة', 'الموقع مستضاف على GitHub Pages التابعة لشركة GitHub, Inc. وقد تسجّل GitHub بيانات تقنية مثل عنوان IP لتقديم الصفحات وحماية خدمتها، وفق <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">بيان الخصوصية الخاص بها</a>. لا أطّلع على هذه البيانات.'),
+ ('الجهة المسؤولة', 'aliaspli.com هو الموقع الشخصي لعلي العسبلي (المعروف أيضاً باسم علي عمر)، المقيم في المملكة المتحدة، وهو المتحكم في أي بيانات شخصية يرد ذكرها هنا وفق اللائحة العامة لحماية البيانات في المملكة المتحدة وقانون حماية البيانات لعام 2018. ويمكن إرسال الأسئلة عن هذا الإشعار إلى <a href="#" data-c="personal" rel="nofollow">…</a>.'),
+ ('ما يجمعه الموقع', 'لا يجمع الموقع أي بيانات مباشرة. ليس فيه ملفات تعريف ارتباط (cookies) ولا أدوات تحليل أو تتبع ولا إعلانات ولا نماذج. يحمّل الموقع خطوطه وصوره من خادمه، فلا ترسل زيارتك أي طلب إلى شركات أخرى.'),
+ ('الاستضافة', 'الموقع مستضاف على GitHub Pages التابعة لشركة GitHub, Inc. وقد تسجّل GitHub بيانات تقنية مثل عنوان IP لتقديم الصفحات وحماية خدمتها، وفق <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">بيان الخصوصية لديها</a>. لا أطّلع على هذه البيانات.'),
  ('عند مراسلتي', 'إذا راسلتني بالبريد الإلكتروني أو واتساب، يصلني اسمك وبيانات التواصل معك وما ترسله. أستخدم ذلك فقط لقراءة رسالتك والرد عليها والاحتفاظ بسجل المراسلات، استناداً إلى مصلحتي المشروعة في الرد (المادة 6(1)(و) من اللائحة). لا أبيع هذه البيانات ولا أؤجرها ولا أنشرها، ولا أشاركها إلا بموافقتك أو إذا ألزمني القانون. أحتفظ بالمراسلات ما دامت لازمة لهذا الغرض ثم أحذفها. وتخضع رسائل واتساب أيضاً لشروط واتساب (Meta).'),
- ('المعلومات الحساسة', 'الرجاء عدم إرسال تفاصيل انتهاكات حقوق الإنسان أو هويات الضحايا والشهود أو أي بيانات شخصية حساسة عبر هذه القنوات، فالبريد الإلكتروني العادي ليس آمناً بما يكفي لذلك. للإبلاغ عن حالة في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a>. وإذا أرسلت معلومات حساسة رغم ذلك فأنت تتحمل مخاطر إرسالها، مع أني سأتعامل معها بعناية.'),
+ ('المعلومات الحساسة', 'أرجو ألا ترسل عبر هذه القنوات تفاصيل انتهاكات حقوق الإنسان أو هويات الضحايا والشهود أو أي بيانات شخصية حساسة، فالبريد الإلكتروني العادي ليس آمناً بما يكفي لذلك. للإبلاغ عن حالة في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a>. وإذا أرسلت معلومات حساسة رغم ذلك فأنت تتحمل مخاطر إرسالها، مع أني سأتعامل معها بعناية.'),
  ('حقوقك', 'يحق لك طلب الاطلاع على بياناتك الشخصية التي أحتفظ بها، وطلب تصحيحها أو حذفها أو تقييد استخدامها، والاعتراض على طريقة استخدامها. سأرد خلال شهر واحد. وإذا لم تكن راضياً، يمكنك تقديم شكوى إلى مكتب مفوض المعلومات البريطاني عبر <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.'),
  ('المحتوى وحدود المسؤولية', 'الآراء المنشورة في هذا الموقع وفي كتاباتي آرائي الشخصية، ولا تمثّل بالضرورة منظمة رصد الجرائم في ليبيا أو أي جهة أخرى ما لم يُذكر ذلك. المحتوى للمعلومات العامة، وقد يتغيّر دون إشعار، وليس استشارة قانونية. وفي الحدود التي يسمح بها القانون، لا أتحمل مسؤولية أي خسارة تنتج عن استخدام هذا الموقع أو المواقع المرتبطة به، ولست مسؤولاً عن محتوى المواقع الخارجية أو ممارساتها في الخصوصية.'),
- ('حقوق النشر', 'النصوص والصور في هذا الموقع محفوظة الحقوق لعلي العسبلي ما لم يُذكر غير ذلك. يجوز اقتباس مقاطع قصيرة مع نسبتها بوضوح ووضع رابط إلى الصفحة، وأي استخدام آخر، بما فيه الصور، يحتاج إذناً كتابياً. اسم منظمة رصد الجرائم في ليبيا وتقاريرها ملك للمنظمة. ويجوز لمحركات البحث وخدمات الذكاء الاصطناعي فهرسة الموقع وتلخيصه بشرط نسبته بشكل صحيح.'),
+ ('حقوق النشر', 'النصوص والصور في هذا الموقع محفوظة الحقوق لعلي العسبلي ما لم يُذكر غير ذلك. يجوز اقتباس مقاطع قصيرة مع نسبتها بوضوح ووضع رابط إلى الصفحة، وأي استخدام آخر، بما فيه الصور، يحتاج إذناً كتابياً. اسم منظمة رصد الجرائم في ليبيا وتقاريرها ملك للمنظمة. ويجوز لمحركات البحث وخدمات الذكاء الاصطناعي فهرسة الموقع وتلخيصه بشرط نسبة المحتوى إلى مصدره بوضوح.'),
  ('التعديلات والقانون الواجب التطبيق', 'قد أحدّث هذا الإشعار، ويبيّن التاريخ أدناه آخر نسخة منه. يخضع الإشعار لقانون إنجلترا وويلز. وإذا اختلفت النسختان العربية والإنجليزية تُعتمد النسخة الإنجليزية.'),
 ]
 
@@ -482,42 +482,42 @@ def en_privacy():
 def ar_home():
     cur = 'ar/'
     recent = work_items(['rsa', 'icj', 'aj-may', 'annual', 'aj-feb'], 'ar')
-    lcw = '''<div class="prose"><p>أسّست منظمة رصد الجرائم في ليبيا عام 2019 وما زلت أديرها. وهي منظمة حقوقية مستقلة يقودها ناجون ومسجّلة في المملكة المتحدة، ويوثّق باحثوها الميدانيون الانتهاكات الجسيمة في أنحاء ليبيا.</p>
-<p>تقارير المنظمة وإحصاءاتها، وقنوات الإبلاغ عن الحالات، موجودة في موقعها الخاص.</p>
+    lcw = '''<div class="prose"><p>«رصد» منظمة حقوقية مستقلة مسجّلة في المملكة المتحدة، يقودها ناجون من انتهاكات جسيمة، ويوثّق باحثوها الميدانيون الانتهاكات في أنحاء ليبيا.</p>
+<p>تقاريرها وإحصاءاتها، وطريقة الإبلاغ عن الحالات، موجودة في موقعها.</p>
 </div>
 <p class="more"><a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo''' + OUTARR() + '''</a></p>'''
     writing = items([
       ('بالعربية', 'الجزيرة', 'تدوينات عن العدالة والإفلات من العقاب في ليبيا', AJ_AUTHOR),
       ('بالعربية', 'العربي الجديد', 'مقالات رأي', ARABY),
       ('بالعربية', 'عربي21', 'مقالات رأي', ARABI21),
-      ('بالإنجليزية', 'مركز Ceasefire للحقوق المدنية', 'تحليلات حول المحكمة الجنائية الدولية والمحاسبة في ليبيا', CF_AUTHOR),
-      ('بالإنجليزية', 'OMCT', 'نداء من أجل العدالة لضحايا الإخفاء القسري في ليبيا، 2023', OMCT),
+      ('بالإنجليزية', 'مركز Ceasefire للحقوق المدنية', 'تحليلات عن المحكمة الجنائية الدولية والمساءلة في ليبيا', CF_AUTHOR),
+      ('بالإنجليزية', 'المنظمة العالمية لمناهضة التعذيب', 'نداء من أجل العدالة لضحايا الإخفاء القسري في ليبيا، 2023', OMCT),
     ], ['newspaper', 'newspaper', 'newspaper', 'globe', 'globe']) + '<p class="more"><a href="' + rel(cur, 'ar/work/') + '">كل الأعمال' + ARROW() + '</a></p>'
     main = f'''
 <section class="hero" aria-labelledby="name">
-<div class="name"><h1 id="name">علي العسبلي</h1><p class="aka">يُعرف أيضاً باسم علي عمر</p><ul class="roles"><li>{ic('building-2')}<span>مؤسس منظمة رصد الجرائم في ليبيا ومديرها</span></li><li>{ic('shield')}<span>عضو الجمعية العامة للمنظمة العالمية لمناهضة التعذيب</span></li><li>{ic('award')}<span>زميل الجمعية الملكية للفنون</span></li></ul></div>
+<div class="name"><h1 id="name">علي العسبلي</h1><p class="aka">يُعرف أيضاً باسم علي عمر</p><ul class="roles"><li>{ic('building-2')}<span>مؤسس ومدير منظمة رصد الجرائم في ليبيا</span></li><li>{ic('shield')}<span>عضو الجمعية العامة للمنظمة العالمية لمناهضة التعذيب</span></li><li>{ic('award')}<span>زميل الجمعية الملكية للفنون</span></li></ul></div>
 <div class="text intro">
 <p>أنا مدافع ليبي عن حقوق الإنسان وكاتب. أسّست منظمة رصد الجرائم في ليبيا عام 2019، وأديرها من المملكة المتحدة.</p>
-<p>أوثّق الانتهاكات في ليبيا منذ عام 2011، وقضيت عام 2016 مئة وعشرين يوماً في سجن قرنادة بسبب انتقادي العلني للجماعات المسلحة.</p>
+<p>أوثّق الانتهاكات في ليبيا منذ عام 2011. وفي عام 2016 احتُجزت 120 يوماً في سجن قرنادة العسكري لأني انتقدت الجماعات المسلحة علناً.</p>
 <p class="more"><a href="{rel(cur, 'ar/about/')}">السيرة الكاملة{ARROW()}</a></p>
 </div>
 <figure class="pic"><picture><source media="(max-width:40rem)" type="image/webp" srcset="../ali-alaspli-wide-600.webp 600w, ../ali-alaspli-wide-1200.webp 1200w" sizes="100vw" width="1200" height="742"><source media="(max-width:40rem)" srcset="../ali-alaspli-wide-600.jpg 600w, ../ali-alaspli-wide.jpg 1200w" sizes="100vw" width="1200" height="742"><source type="image/webp" srcset="../ali-alaspli-portrait-427.webp 427w, ../ali-alaspli-portrait-854.webp 854w" sizes="(max-width:64rem) 38vw, 382px" width="854" height="1382"><img srcset="../ali-alaspli-portrait-427.jpg 427w, ../ali-alaspli-portrait.jpg 854w" sizes="(max-width:64rem) 38vw, 382px" src="../ali-alaspli-portrait.jpg" alt="علي العسبلي في ساحة الأمم أمام مكتب الأمم المتحدة في جنيف" width="854" height="1382" fetchpriority="high"></picture><figcaption>{ic('map-pin')}<span>مكتب الأمم المتحدة في جنيف، 2026</span></figcaption></figure>
 </section>
 <figure class="quote rv"><blockquote cite="https://lcw.ngo/wp-content/uploads/2024/12/%D8%A5%D8%AD%D8%A7%D8%B7%D8%A9-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%B1%D8%B5%D8%AF-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-3.pdf"><p>يجب أن تكون المساءلة أولوية قصوى قبل أي عملية سياسية أو انتخابات.</p></blockquote><figcaption>من إحاطتي أمام مجلس الأمن الدولي، 16 ديسمبر 2024. <a href="https://lcw.ngo/wp-content/uploads/2024/12/%D8%A5%D8%AD%D8%A7%D8%B7%D8%A9-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%B1%D8%B5%D8%AF-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-3.pdf" target="_blank" rel="noopener">النص الكامل</a></figcaption></figure>
-{g('recent', 'جديد', recent)}
-{g('lcw', 'رصد الجرائم في ليبيا', lcw, 'band')}
+{g('recent', 'أحدث الأعمال', recent)}
+{g('lcw', 'منظمة رصد الجرائم في ليبيا', lcw, 'band')}
 {g('writing', 'كتابات', writing)}
 '''
     return page('ar', 'home', main)
 
 def ar_about():
     bio = '''<div class="prose">
-<p>علي العسبلي، المعروف أيضاً باسم علي عمر، مدافع ليبي عن حقوق الإنسان وباحث وكاتب، وسجين رأي سابق. وهو مؤسس منظمة رصد الجرائم في ليبيا («رصد») ومديرها منذ تأسيسها عام 2019، ويقيم في المملكة المتحدة.</p>
+<p>علي العسبلي، المعروف أيضاً باسم علي عمر، مدافع ليبي عن حقوق الإنسان وباحث وكاتب، وسجين رأي سابق. وهو مؤسس ومدير منظمة رصد الجرائم في ليبيا («رصد») منذ عام 2019، ويقيم في المملكة المتحدة.</p>
 <p>وُلد في ليبيا عام 1992. ومع اندلاع الثورة في فبراير 2011 بدأ توثيق الانتهاكات في شرق البلاد، وعمل في السنوات التالية مستقلاً يقدّم المشورة لمنظمات ليبية ودولية في التوثيق والمناصرة.</p>
 <p>في مارس 2016 اختُطف واحتُجز 120 يوماً في سجن قرنادة العسكري بسبب انتقاده العلني للجماعات المسلحة. أُفرج عنه في يوليو 2016، فغادر إلى تونس بعد تهديدات جديدة لحياته، ثم استقر في المملكة المتحدة عام 2019.</p>
 <p>أسّس «رصد» في 24 مارس 2019. يقود المنظمة ناجون من انتهاكات جسيمة، ويوثّق باحثوها الميدانيون داخل ليبيا القتل خارج القانون والاعتقال التعسفي والإخفاء القسري والتعذيب والانتهاكات بحق المهاجرين. وفي عام 2025 وثّقت المنظمة 859 انتهاكاً جسيماً وأحالت 11 شاهداً إلى المحكمة الجنائية الدولية.</p>
 <p>ينقل هذه الأدلة إلى الهيئات الدولية. ففي ديسمبر 2023 ألقى بياناً مشتركاً باسم «رصد» ومنظمات من المجتمع المدني الليبي في الدورة الثانية والعشرين لجمعية الدول الأطراف في نظام روما الأساسي بنيويورك. وفي 16 ديسمبر 2024 قدّم إحاطة أمام مجلس الأمن الدولي دعا فيها إلى أن تسبق المساءلةُ أيَّ عملية سياسية أو انتخابات. وتحدّث كذلك أمام مجلس حقوق الإنسان، وألقى في أغسطس 2025 بيان «رصد» في الجلسة التمهيدية للاستعراض الدوري الشامل لليبيا في جنيف.</p>
-<p>يكتب بالعربية والإنجليزية عن العدالة والإفلات من العقاب وعمل المحكمة الجنائية الدولية في ليبيا، وينشر مقالاته في الجزيرة والعربي الجديد وعربي21 ومدونة مركز Ceasefire للحقوق المدنية. وفي عام 2026 أصدرت «رصد» واللجنة الدولية للحقوقيين تقريراً مشتركاً عن تعاون الاتحاد الأوروبي مع ليبيا في ملف الهجرة.</p>
+<p>يكتب بالعربية والإنجليزية عن العدالة والإفلات من العقاب وعمل المحكمة الجنائية الدولية في ليبيا، وينشر مقالاته في الجزيرة والعربي الجديد وعربي21 وموقع مركز Ceasefire للحقوق المدنية. وفي عام 2026 أصدرت «رصد» واللجنة الدولية للحقوقيين تقريراً مشتركاً عن تعاون الاتحاد الأوروبي مع ليبيا في ملف الهجرة.</p>
 <p>انتُخب عام 2025 عضواً في الجمعية العامة للمنظمة العالمية لمناهضة التعذيب، وحصل عام 2026 على زمالة الجمعية الملكية للفنون.</p>
 </div>'''
     tl = [('1992', ['الولادة في ليبيا.']),
@@ -525,21 +525,21 @@ def ar_about():
           ('2016', ['الاحتجاز 120 يوماً في سجن قرنادة العسكري، ثم المغادرة إلى تونس.']),
           ('2019', ['الاستقرار في المملكة المتحدة وتأسيس منظمة رصد الجرائم في ليبيا في 24 مارس.']),
           ('2023', ['بيان مشترك للمجتمع المدني في الدورة الثانية والعشرين لجمعية الدول الأطراف في نظام روما الأساسي، نيويورك.']),
-          ('2024', ['إحاطة أمام مجلس الأمن الدولي حول حقوق الإنسان في ليبيا، 16 ديسمبر.', 'جائزة كتابة من المركز الدولي للعدالة الانتقالية (ICTJ).']),
+          ('2024', ['إحاطة أمام مجلس الأمن الدولي عن حقوق الإنسان في ليبيا، 16 ديسمبر.', 'جائزة كتابة من المركز الدولي للعدالة الانتقالية (ICTJ).']),
           ('2025', ['بيان «رصد» في الجلسة التمهيدية للاستعراض الدوري الشامل لليبيا، جنيف.', 'الانتخاب عضواً في الجمعية العامة للمنظمة العالمية لمناهضة التعذيب.']),
           ('2026', ['تقرير مشترك لـ«رصد» واللجنة الدولية للحقوقيين عن تعاون الاتحاد الأوروبي مع ليبيا في ملف الهجرة.', 'الحصول على زمالة الجمعية الملكية للفنون.'])]
     tl_html = '<ol class="tl">' + ''.join(f'<li><span class="y">{y}</span><div>' + ''.join(f'<p>{p}</p>' for p in ps) + '</div></li>' for y, ps in tl) + '</ol>'
     areas = '<ul class="inline">' + ''.join(f'<li>{a}</li>' for a in [
-        'توثيق الانتهاكات الجسيمة', 'المحكمة الجنائية الدولية', 'آليات حقوق الإنسان الأممية',
+        'توثيق الانتهاكات الجسيمة', 'المحكمة الجنائية الدولية', 'آليات الأمم المتحدة لحقوق الإنسان',
         'الاعتقال التعسفي والإخفاء القسري', 'حرية التعبير', 'إدارة منظمات المجتمع المدني']) + '</ul>'
-    members = items([('2026', 'زميل', 'الجمعية الملكية للفنون والصناعات والتجارة، لندن', None),
+    members = items([('2026', 'زميل', 'الجمعية الملكية للفنون، لندن', None),
                      ('2025', 'عضو الجمعية العامة', 'المنظمة العالمية لمناهضة التعذيب (OMCT)، جنيف', None),
                      ('2024', 'جائزة كتابة', 'المركز الدولي للعدالة الانتقالية (ICTJ)', None)], ['award', 'shield', 'pen-line'])
     ids = pairs([(ic('orcid', True) + 'ORCID', ext('https://orcid.org/0009-0000-8653-0384', '0009-0000-8653-0384')),
                  (ic('googlescholar', True) + 'Google Scholar', ext('https://scholar.google.com/citations?user=PsMvNR0AAAAJ', 'PsMvNR0AAAAJ')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
     main = f'''
-<div class="ph"><h1>التعريف</h1><p>كتبتُ السِّيَر في هذه الصفحة بصيغة الغائب ليستخدمها الصحفيون ومنظّمو الفعاليات كما هي.</p></div>
+<div class="ph"><h1>التعريف</h1><p>كتبتُ النبذات في هذه الصفحة بصيغة الغائب، ليستخدمها الصحفيون ومنظمو الفعاليات كما هي.</p></div>
 {g('media', 'للإعلام', MEDIA_AR)}
 {g('bio', 'السيرة الكاملة', bio)}
 {g('timeline', 'محطات', tl_html)}
@@ -552,7 +552,7 @@ def ar_about():
 
 def ar_contact():
     direct, prof = contact_rows('ar')
-    note = '<p class="note">الرجاء عدم إرسال تفاصيل الحالات أو أسماء الضحايا أو بيانات الشهود هنا. للإبلاغ عن انتهاك في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a> لتصل المعلومات إلى فريق التوثيق.</p>'
+    note = '<p class="note">أرجو ألا ترسل هنا تفاصيل الحالات أو أسماء الضحايا أو بيانات الشهود. للإبلاغ عن انتهاك في ليبيا، تواصل مع منظمة رصد الجرائم في ليبيا عبر <a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo</a> لتصل المعلومات إلى فريق التوثيق.</p>'
     main = f'''
 <div class="ph"><h1>التواصل</h1><p>للمقابلات ودعوات المشاركة والأبحاث والتعاون. أقرأ كل رسالة، وقد يستغرق الرد بضعة أيام.</p></div>
 {g('direct', 'البريد والهاتف', direct)}
@@ -601,10 +601,10 @@ def work_page(lang):
       ('بالإنجليزية' if ar else 'English', 'مركز Ceasefire للحقوق المدنية' if ar else 'Ceasefire Centre for Civilian Rights', 'صفحة الكاتب' if ar else 'Author page', CF_AUTHOR),
     ], ['newspaper', 'newspaper', 'newspaper', 'globe'])
     if ar:
-        intro = 'مقالات كتبتها، وبيانات ألقيتها، وتقارير أصدرتها منظمة رصد الجرائم في ليبيا التي أديرها، وتغطيات لعملي. نوع كل عنصر مكتوب بجانب تاريخه.'
+        intro = 'في هذه الصفحة مقالاتي، والبيانات التي ألقيتها، والتقارير المؤسسية لمنظمة رصد الجرائم في ليبيا («رصد»)، وتغطيات إعلامية لعملي. يظهر نوع كل عنصر بجانب تاريخه.'
         secs = [('articles', 'مقالات', work_items(by_kind('article'), lang, True)),
                 ('statements', 'بيانات', work_items(by_kind('statement'), lang, True)),
-                ('reports', 'تقارير مؤسسية', '<p class="note">تقارير تصدرها منظمة رصد الجرائم في ليبيا بصفتها المؤسسية، وتعمل عليها فرق المنظمة.</p>' + work_items(by_kind('report'), lang, True)),
+                ('reports', 'تقارير مؤسسية', '<p class="note">تصدر هذه التقارير باسم «رصد» بوصفها مؤسسة، ويعدّها فريقها.</p>' + work_items(by_kind('report'), lang, True)),
                 ('coverage', 'في الإعلام', work_items(by_kind('press'), lang, True)),
                 ('outlets', 'أين أكتب', outlets)]
         h1 = 'أعمال'
