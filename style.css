@@ -126,8 +126,6 @@ p a:hover,.legal a:hover{text-decoration-color:currentColor}
 
 .more{margin-top:var(--s4)}
 .more a{font-weight:500}
-.more a::after{content:" →"}
-[dir=rtl] .more a::after{content:" ←"}
 
 /* footer */
 .foot{display:grid;grid-template-columns:23.6% 61.8% 14.6%;padding-block:var(--s4) var(--s5);border-top:1px solid var(--line);font-size:var(--t-1);color:var(--mute)}
@@ -196,11 +194,10 @@ body{overflow-x:clip}
 .site-foot{background:#151515;color:#9b9893}
 .site-foot .call{display:grid;grid-template-columns:23.6% 61.8% 14.6%;padding-block:var(--s6) var(--s5)}
 .site-foot .call span{grid-column:1;font-size:var(--t-1);padding-top:var(--s2)}
-.site-foot .call a{grid-column:2;font-size:var(--t4);font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#f2f0ed}
-:lang(ar) .site-foot .call a{letter-spacing:0;line-height:1.5}
-.site-foot .call a::after{content:" →";color:var(--acc);transition:margin .2s}
-[dir=rtl] .site-foot .call a::after{content:" ←"}
-.site-foot .call a:hover{color:#fff}
+.site-foot .call>div{grid-column:2}
+.site-foot .call a.big{display:inline-flex;align-items:center;gap:var(--s3);font-size:var(--t4);font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#f2f0ed}
+:lang(ar) .site-foot .call a.big{letter-spacing:0;line-height:1.5}
+.site-foot .call a.big:hover{color:#fff}
 .site-foot .foot{border-top:1px solid #2c2c2c}
 .site-foot .foot a{color:#c9c6c1}
 .site-foot .foot a:hover{color:#fff}
@@ -222,8 +219,54 @@ body{overflow-x:clip}
   .quote blockquote{grid-column:1;font-size:var(--t2)}
   .nums b{font-size:var(--t4)}
   .nums{gap:0}
-  .site-foot .call a{grid-column:1;font-size:var(--t3);margin-top:var(--s2)}
+  .site-foot .call>div{grid-column:1;margin-top:var(--s2)}
+  .site-foot .call a.big{font-size:var(--t3)}
 }
 .roles{list-style:none;margin-top:var(--s5);padding-top:var(--s3);border-top:2px solid var(--acc);max-width:61.8%;font-size:var(--t-1);line-height:1.618;color:var(--ink2)}
 .roles li+li{margin-top:var(--s1)}
 @media (max-width:40rem){.roles{display:none}}
+
+/* ---------- icons (Lucide, ISC; brand marks from Simple Icons, CC0) ---------- */
+.ic{width:1em;height:1em;flex:none;vertical-align:-.14em}
+[dir=rtl] .ic.flip{transform:scaleX(-1)}
+.more a{display:inline-flex;align-items:center;gap:var(--s2)}
+.more a .ic{color:var(--acc);transition:transform .2s}
+.more a:hover .ic{transform:translateX(.236rem)}
+[dir=rtl] .more a:hover .ic{transform:scaleX(-1) translateX(.236rem)}
+.band .more a .ic{color:#f2f0ed}
+.lang{display:inline-flex;align-items:center;gap:var(--s1)}
+.lang .ic{color:var(--acc)}
+.roles li{display:flex;align-items:center;gap:var(--s2)}
+.roles .ic{color:var(--acc);font-size:1rem}
+
+/* list rows with an icon tile: tile 2.618rem, i.e. phi^2 x the 1rem icon */
+.list li.has-i{display:grid;grid-template-columns:2.618rem minmax(0,1fr);column-gap:var(--s3);align-items:start}
+.ib{display:grid;place-items:center;width:2.618rem;height:2.618rem;border:1px solid var(--line);color:var(--acc);font-size:1.272rem;transition:background .2s,color .2s,border-color .2s}
+.list li.has-i:hover .ib{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* key column icons on contact and research rows */
+.pair .k{display:flex;align-items:center;gap:var(--s2)}
+.pair .k .ic{color:var(--ink);font-size:1.272rem}
+
+/* social icons in the footer: 2.618rem square targets */
+.soc{display:flex;flex-wrap:wrap;gap:var(--s2);list-style:none;margin-top:var(--s4)}
+.soc a{display:grid;place-items:center;width:2.618rem;height:2.618rem;border:1px solid #2c2c2c;color:#c9c6c1;font-size:1.272rem;transition:background .2s,color .2s,border-color .2s}
+.soc a:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* ---------- portrait: golden rectangle, offset accent block, caption on the photo ---------- */
+.pic{position:relative;align-self:start;margin:var(--s4) var(--s4) 0 0}
+[dir=rtl] .pic{margin:var(--s4) 0 0 var(--s4)}
+.pic::before{content:"";position:absolute;z-index:0;inset-inline-end:calc(-1*var(--s4));top:calc(-1*var(--s4));width:61.8%;height:38.2%;background:var(--acc)}
+.pic picture,.pic img{position:relative;z-index:1;display:block;width:100%}
+.hero .pic img{aspect-ratio:1/1.618;object-fit:cover;object-position:56% 50%}
+.pic figcaption{position:absolute;z-index:2;inset-inline:0;bottom:0;display:flex;align-items:center;gap:var(--s1);margin:0;padding:var(--s5) var(--s3) var(--s3);font-size:var(--t-1);color:#fff;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0))}
+.pic figcaption .ic{color:#fff}
+@media (max-width:40rem){
+  .hero{grid-template-columns:1fr;grid-template-areas:"pic" "name" "text";padding-top:0}
+  .pic,[dir=rtl] .pic{margin:0 calc(-1*var(--gut))}
+  .pic::before{display:none}
+  .hero .pic img{aspect-ratio:1.618/1;object-position:50% 30%}
+  .pic figcaption{padding-inline:var(--gut)}
+  .hero .name{padding:var(--s4) 0 0}
+  .nav a{display:inline-block;padding-block:var(--s2)}
+}
