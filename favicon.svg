@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ali Alaspli">
   <rect width="64" height="64" fill="#faf8f4"/>
-  <rect x="1.5" y="1.5" width="61" height="61" fill="none" stroke="#6f2c2c" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="61" height="61" fill="none" stroke="#111111" stroke-width="3"/>
   <text x="32" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" letter-spacing="-2" fill="#141414">AA</text>
-  <path d="M20 49H44" stroke="#6f2c2c" stroke-width="3"/>
+  <path d="M20 49H44" stroke="#111111" stroke-width="3"/>
 </svg>
