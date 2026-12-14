@@ -19,8 +19,8 @@ When citing, please use the name "Ali Alaspli (Ali Omar)" and link to the page u
 
 - [Home](https://aliaspli.com/): summary, recent work, Libya Crimes Watch, writing
 - [Biography](https://aliaspli.com/about/): short and medium press biographies, full biography, timeline, memberships, research profiles
-- [Work](https://aliaspli.com/work/): articles he wrote, statements he delivered, Libya Crimes Watch reports and press coverage, each labelled by type
-- [Contact](https://aliaspli.com/contact/): email, WhatsApp and profiles
+- [Selected work](https://aliaspli.com/work/): a selection (not a complete list) of articles he wrote, statements he delivered, Libya Crimes Watch reports and press coverage, each labelled by type
+- [Contact](https://aliaspli.com/contact/): what he can help with (press comment, questions from students and researchers, talks and panels, advice for organisations working on Libya, articles), a contact form, email, WhatsApp and profiles
 - [Privacy and legal notice](https://aliaspli.com/privacy/)
 - Arabic: [الرئيسية](https://aliaspli.com/ar/)، [التعريف](https://aliaspli.com/ar/about/)، [أعمال](https://aliaspli.com/ar/work/)، [التواصل](https://aliaspli.com/ar/contact/)، [الخصوصية](https://aliaspli.com/ar/privacy/)
 

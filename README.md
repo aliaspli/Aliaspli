@@ -36,3 +36,7 @@ python3 tools/build.py .
 - `tools/icons/` holds the SVG icons the build uses.
 
 When you change a fact in the biography, also update `llms.txt`.
+
+## Contact form
+
+The form on the Contact pages posts to Web3Forms, which emails each message to the inbox its access key was created for. Put the key in `FORM_KEY` in `tools/build.py` and rebuild. The key is public by design. Until it is set, the form tells visitors to use email instead.

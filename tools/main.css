@@ -269,7 +269,7 @@ html,body{overflow-x:hidden}
 @media (max-width:40rem){
   .top .wrap{gap:var(--s3)}
   .nav{gap:var(--s3);font-size:.886rem}
-  .lang .ic{display:none}
+  .lang .ic{width:.9em;height:.9em}
 }
 
 .site-foot .foot{color:#9b9893}
@@ -277,3 +277,29 @@ html,body{overflow-x:hidden}
   .top .wrap{gap:var(--s2)}
   .nav{gap:.75rem;font-size:.8rem}
 }
+
+/* contact form: same rhythm as the rest of the page (phi spacing, hairline borders, black on white) */
+.cf{display:grid;gap:var(--s4);max-width:38em}
+.cf .f2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4)}
+.cf label{display:grid;gap:var(--s1)}
+.cf label>span{font-size:var(--t-1);color:var(--ink2);font-weight:500}
+.cf label small{font-weight:400;color:var(--mute);font-size:1em}
+.cf input,.cf select,.cf textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--grey);border-radius:0;padding:var(--s2) var(--s3);width:100%;line-height:1.5;-webkit-appearance:none;appearance:none}
+.cf select{background-image:linear-gradient(45deg,transparent 50%,var(--ink2) 50%),linear-gradient(135deg,var(--ink2) 50%,transparent 50%);background-position:calc(100% - 1.15rem) 55%,calc(100% - .8rem) 55%;background-size:.35rem .35rem;background-repeat:no-repeat;padding-inline-end:var(--s5)}
+[dir=rtl] .cf select{background-position:1.15rem 55%,.8rem 55%}
+.cf textarea{resize:vertical;min-height:10rem}
+.cf input:focus,.cf select:focus,.cf textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.cf .fine{font-size:var(--t-1);color:var(--mute);line-height:1.5}
+.cf button{justify-self:start;display:inline-flex;align-items:center;gap:var(--s2);font:inherit;font-weight:500;color:#fff;background:var(--ink);border:1px solid var(--ink);padding:var(--s2) var(--s4);cursor:pointer}
+.cf button:hover{background:#333}
+.cf button:disabled{opacity:.6;cursor:wait}
+.cf button .ic{width:1em;height:1em}
+[dir=rtl] .cf button .ic{transform:scaleX(-1)}
+.cf .status:empty{display:none}
+.cf .status{font-size:var(--t-1);padding-inline-start:var(--s3);border-inline-start:2px solid var(--ink)}
+.cf .status.err{border-color:#8a1c1c;color:#8a1c1c}
+.cf .status a{text-decoration:underline}
+.cf .hp{position:absolute;inset-inline-start:0;width:1px;height:1px;padding:0;border:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);opacity:0}
+.cf{position:relative}
+.help .t{font-weight:500}
+@media (max-width:40rem){.cf .f2{grid-template-columns:1fr}}
