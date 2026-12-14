@@ -29,6 +29,20 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://aliaspli.com/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aliaspli.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://aliaspli.com/ar/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aliaspli.com/work/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://aliaspli.com/ar/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aliaspli.com/work/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://aliaspli.com/ar/work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aliaspli.com/work/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://aliaspli.com/contact/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://aliaspli.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://aliaspli.com/ar/contact/"/>

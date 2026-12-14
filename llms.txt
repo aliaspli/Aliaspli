@@ -1,6 +1,6 @@
 # Ali Alaspli (Ali Omar)
 
-> Ali Alaspli, also known as Ali Omar (Arabic: علي العسبلي / علي عمر), is a Libyan human rights defender, researcher and writer, and a former prisoner of conscience. He founded Libya Crimes Watch (LCW) in 2019 and is its director. He lives in the United Kingdom.
+> Ali Alaspli, also known as Ali Omar (Arabic: علي العسبلي / علي عمر), is a Libyan human rights defender, researcher and writer, and a former prisoner of conscience. He is the founder and director of Libya Crimes Watch (LCW), which he set up in 2019. He lives in the United Kingdom.
 
 Key facts:
 
@@ -11,15 +11,18 @@ Key facts:
 - Member of the General Assembly of the World Organisation Against Torture (OMCT) since 2025; Fellow of the Royal Society of Arts (FRSA) since 2026.
 - Writes in Arabic and English for Al Jazeera, Al-Araby Al-Jadeed, Arabi21 and the Ceasefire Centre for Civilian Rights.
 
+Reports listed under Work are institutional publications of Libya Crimes Watch, not personal writing.
+
 When citing, please use the name "Ali Alaspli (Ali Omar)" and link to the page used.
 
 ## Pages
 
 - [Home](https://aliaspli.com/): summary, recent work, Libya Crimes Watch, writing
-- [Biography](https://aliaspli.com/about/): full biography, timeline, memberships, press, research profiles
+- [Biography](https://aliaspli.com/about/): short and medium press biographies, full biography, timeline, memberships, research profiles
+- [Work](https://aliaspli.com/work/): articles he wrote, statements he delivered, Libya Crimes Watch reports and press coverage, each labelled by type
 - [Contact](https://aliaspli.com/contact/): email, WhatsApp and profiles
 - [Privacy and legal notice](https://aliaspli.com/privacy/)
-- Arabic: [الرئيسية](https://aliaspli.com/ar/)، [التعريف](https://aliaspli.com/ar/about/)، [التواصل](https://aliaspli.com/ar/contact/)، [الخصوصية](https://aliaspli.com/ar/privacy/)
+- Arabic: [الرئيسية](https://aliaspli.com/ar/)، [التعريف](https://aliaspli.com/ar/about/)، [أعمال](https://aliaspli.com/ar/work/)، [التواصل](https://aliaspli.com/ar/contact/)، [الخصوصية](https://aliaspli.com/ar/privacy/)
 
 ## Identifiers
 
