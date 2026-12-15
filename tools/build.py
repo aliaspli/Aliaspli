@@ -95,11 +95,11 @@ T = {
 }
 META = {
  ('en','work'): ('Selected work | Ali Alaspli (Ali Omar)',
-   'A selection of articles, statements to the UN and the ICC, institutional reports and press coverage by and about Ali Alaspli (Ali Omar), with dates, publishers and links.'),
+   'Selected articles, UN and ICC statements, institutional reports and press coverage by and about Ali Alaspli (Ali Omar), with dates and links.'),
  ('ar','work'): ('أعمال مختارة | علي العسبلي (علي عمر)',
-   'مختارات من مقالات علي العسبلي (علي عمر) وبياناته أمام الأمم المتحدة والمحكمة الجنائية الدولية، وتقارير مؤسسية وتغطيات صحفية، مع التواريخ والناشرين والروابط.'),
+   'مختارات من مقالات علي العسبلي (علي عمر) وبياناته أمام الأمم المتحدة والمحكمة الجنائية الدولية، وتقارير مؤسسية وتغطيات صحفية، مع التواريخ والروابط.'),
  ('en','home'): ('Ali Alaspli (Ali Omar) | Libyan human rights defender',
-   'Ali Alaspli (Ali Omar), Libyan human rights defender, writer and former prisoner of conscience. Founder and director of Libya Crimes Watch, based in the UK.'),
+   'Ali Alaspli (Ali Omar), Libyan human rights defender, writer and former prisoner of conscience. Founder and director of Libya Crimes Watch, UK-based.'),
  ('en','about'): ('About Ali Alaspli (Ali Omar)',
    'Biography of Ali Alaspli (Ali Omar): human rights work in Libya since 2011, Libya Crimes Watch, the UN Security Council, the ICC and his writing.'),
  ('en','contact'): ('Contact | Ali Alaspli', 'Contact Ali Alaspli (Ali Omar) for press comment, research questions, talks and advice on Libya and the ICC: contact form, email, WhatsApp and profiles.'),
@@ -314,7 +314,7 @@ def page(lang, key, main, script=False):
 <meta name="format-detection" content="telephone=no">
 <link rel="preload" href="{asset(cur, 'fonts/' + font)}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{asset(cur, 'style.css')}">
-<meta property="og:type" content="{'profile' if key == 'home' else 'website'}">
+<meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="{e(t['name'])}">
 <meta property="og:locale" content="{t['locale']}">
@@ -573,7 +573,7 @@ def ar_about():
     bio = '''<div class="prose">
 <p>علي العسبلي، المعروف أيضاً باسم علي عمر، مدافع ليبي عن حقوق الإنسان وباحث وكاتب. وهو مؤسس ومدير منظمة رصد الجرائم في ليبيا («رصد»)، ويقيم في المملكة المتحدة.</p>
 <p>وُلد في ليبيا عام 1992، وبدأ توثيق الانتهاكات في شرق البلاد مع اندلاع الثورة في فبراير 2011. وعمل في السنوات التالية مستقلاً، يقدّم المشورة لمنظمات ليبية ودولية في التوثيق والمناصرة.</p>
-<p>في مارس 2016 اختُطف بسبب انتقاده العلني للجماعات المسلحة، وقضى 120 يوماً في سجن قرنادة العسكري. وبعد الإفراج عنه في يوليو من العام نفسه تلقّى تهديدات جديدة، فغادر إلى تونس. ويقيم في المملكة المتحدة منذ عام 2019.</p>
+<p>في مارس 2016 اختُطف بسبب انتقاده العلني للجماعات المسلحة، وقضى 120 يوماً في سجن قرنادة العسكري. وبعد إخلاء سبيله في يوليو من العام نفسه تلقّى تهديدات جديدة، فغادر إلى تونس. ويقيم في المملكة المتحدة منذ عام 2019.</p>
 <p>أسّس «رصد» في 24 مارس 2019. يقود المنظمة ناجون من انتهاكات جسيمة، ويوثّق باحثوها الميدانيون داخل ليبيا القتل خارج نطاق القانون والاعتقال التعسفي والإخفاء القسري والتعذيب والانتهاكات بحق المهاجرين. وفي عام 2025 وثّقت المنظمة 859 انتهاكاً جسيماً وأحالت 11 شاهداً إلى المحكمة الجنائية الدولية.</p>
 <p>يوجّه معظم عمله في المناصرة إلى المحكمة الجنائية الدولية والأمم المتحدة. ففي ديسمبر 2023 ألقى بياناً مشتركاً لمنظمات المجتمع المدني في الدورة الثانية والعشرين لجمعية الدول الأطراف في نظام روما الأساسي بنيويورك. وفي 16 ديسمبر 2024 قدّم إحاطة أمام مجلس الأمن الدولي طالب فيها بأن تسبق المساءلةُ أيَّ عملية سياسية أو انتخابية. وتحدّث كذلك أمام مجلس حقوق الإنسان، وقدّم في أغسطس 2025 بيان «رصد» في الجلسة التمهيدية للاستعراض الدوري الشامل لليبيا في جنيف.</p>
 <p>يكتب بالعربية والإنجليزية عن العدالة والإفلات من العقاب وعمل المحكمة الجنائية الدولية في ليبيا، في الجزيرة والعربي الجديد وعربي21 ومركز Ceasefire للحقوق المدنية.</p>
