@@ -238,7 +238,13 @@ def person(lang):
       "memberOf": [{"@type": "OrganizationRole", "roleName": "Member of the General Assembly", "startDate": "2025",
                     "memberOf": {"@type": "Organization", "name": "World Organisation Against Torture", "alternateName": "OMCT", "url": "https://www.omct.org"}},
                    {"@type": "OrganizationRole", "roleName": "Fellow", "startDate": "2026",
-                    "memberOf": {"@type": "Organization", "name": "Royal Society for Arts, Manufactures and Commerce", "alternateName": "RSA", "url": "https://www.thersa.org"}}],
+                    "memberOf": {"@type": "Organization", "name": "Royal Society for Arts, Manufactures and Commerce", "alternateName": "RSA", "url": "https://www.thersa.org"}},
+                    {"@type": "OrganizationRole", "roleName": "Member", "startDate": "2026-12-20",
+                     "memberOf": {"@type": "Organization", "name": "International Humanitarian Studies Association", "alternateName": "IHSA", "url": "https://ihsa.info/"}},
+                    {"@type": "OrganizationRole", "roleName": "Member", "startDate": "2026-12-20",
+                     "memberOf": {"@type": "Organization", "name": "UPR Academic Network", "alternateName": "UPRAN", "url": "https://www.upran.org/"}},
+                    {"@type": "OrganizationRole", "roleName": "Member", "startDate": "2027-01",
+                     "memberOf": {"@type": "Organization", "name": "British Society for Middle Eastern Studies", "alternateName": "BRISMES", "url": "https://www.brismes.ac.uk/"}}],
       "award": ["Writing award, International Center for Transitional Justice (ICTJ), 2024"],
       "knowsAbout": ["Human rights", "Libya", "Documentation of human rights violations", "International Criminal Court",
                      "UN human rights mechanisms", "Arbitrary detention", "Enforced disappearance", "Freedom of expression", "Transitional justice"],
@@ -408,8 +414,11 @@ def en_about():
         'Documenting grave violations', 'the International Criminal Court', 'UN human rights mechanisms',
         'arbitrary detention and enforced disappearance', 'freedom of expression', 'leading civil society organisations', 'fundraising']) + '</ul>'
     members = items([('2026', 'Fellow', 'Royal Society of Arts (RSA), London', None),
+                     ('Dec 2026', 'Member', '<a href="https://ihsa.info/" target="_blank" rel="noopener">International Humanitarian Studies Association (IHSA)</a>', None),
+                     ('Dec 2026', 'Member', '<a href="https://www.upran.org/" target="_blank" rel="noopener">UPR Academic Network (UPRAN)</a>', None),
+                     ('From Jan 2027', 'Member', '<a href="https://www.brismes.ac.uk/" target="_blank" rel="noopener">British Society for Middle Eastern Studies (BRISMES)</a>', None),
                      ('2025', 'Member of the General Assembly', 'World Organisation Against Torture (OMCT), Geneva', None),
-                     ('2024', 'Writing award', 'International Center for Transitional Justice (ICTJ)', None)], ['award', 'shield', 'pen-line'])
+                     ('2024', 'Writing award', 'International Center for Transitional Justice (ICTJ)', None)], ['award', 'shield', 'shield', 'shield', 'shield', 'pen-line'])
     ids = pairs([(ic('orcid', True) + 'ORCID', ext('https://orcid.org/0009-0000-8653-0384', '0009-0000-8653-0384')),
                  (ic('googlescholar', True) + 'Google Scholar', ext('https://scholar.google.com/citations?user=PsMvNR0AAAAJ', 'PsMvNR0AAAAJ')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
@@ -592,8 +601,11 @@ def ar_about():
         'توثيق الانتهاكات الجسيمة', 'المحكمة الجنائية الدولية', 'آليات الأمم المتحدة لحقوق الإنسان',
         'الاعتقال التعسفي والإخفاء القسري', 'حرية التعبير', 'قيادة منظمات المجتمع المدني', 'جمع التمويل']) + '</ul>'
     members = items([('2026', 'زميل', 'الجمعية الملكية للفنون، لندن', None),
+                     ('ديسمبر 2026', 'عضو', '<a href="https://ihsa.info/" target="_blank" rel="noopener">الجمعية الدولية للدراسات الإنسانية (IHSA)</a>', None),
+                     ('ديسمبر 2026', 'عضو', '<a href="https://www.upran.org/" target="_blank" rel="noopener">الشبكة الأكاديمية للاستعراض الدوري الشامل (UPRAN)</a>', None),
+                     ('اعتباراً من يناير 2027', 'عضو', '<a href="https://www.brismes.ac.uk/" target="_blank" rel="noopener">الجمعية البريطانية لدراسات الشرق الأوسط (BRISMES)</a>', None),
                      ('2025', 'عضو الجمعية العامة', 'المنظمة العالمية لمناهضة التعذيب (OMCT)، جنيف', None),
-                     ('2024', 'جائزة كتابة', 'المركز الدولي للعدالة الانتقالية (ICTJ)', None)], ['award', 'shield', 'pen-line'])
+                     ('2024', 'جائزة كتابة', 'المركز الدولي للعدالة الانتقالية (ICTJ)', None)], ['award', 'shield', 'shield', 'shield', 'shield', 'pen-line'])
     ids = pairs([(ic('orcid', True) + 'ORCID', ext('https://orcid.org/0009-0000-8653-0384', '0009-0000-8653-0384')),
                  (ic('googlescholar', True) + 'Google Scholar', ext('https://scholar.google.com/citations?user=PsMvNR0AAAAJ', 'PsMvNR0AAAAJ')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
