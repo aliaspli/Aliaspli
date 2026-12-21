@@ -156,6 +156,8 @@ PUB = {  # publisher names in both languages
  'cicc': ('Coalition for the International Criminal Court', 'التحالف من أجل المحكمة الجنائية الدولية'),
  'ji': ('JusticeInfo', 'JusticeInfo'), 'un': ('United Nations, meetings coverage', 'الأمم المتحدة، التغطية الصحفية للاجتماعات'),
  'an': ('Arab News', 'عرب نيوز'), 'rsa': ('London', 'لندن'),
+ 'swiss': ('EFE via SWI swissinfo.ch', 'وكالة EFE عبر SWI swissinfo.ch'),
+ 'dw': ('Deutsche Welle (DW)', 'دويتشه فيله (DW)'),
 }
 # kind: article = his own writing; statement = delivered by him; report = institutional (LCW); press = coverage of his work
 WORK = [
@@ -170,10 +172,13 @@ WORK = [
  dict(id='aj-feb', date='2026-02-10', kind='article', lang='ar', t_ar='قتل المطلوبين واغتيال العدالة في ليبيا', pub='aj', url=AJ_FEB),
  dict(id='ji', date='2026-02', kind='press', lang='en', t_en="Gaddafi's death, the last nail in an ICC coffin", pub='ji', url=JINFO, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
  dict(id='cicc-jan', date='2026-01-06', kind='press', lang='en', t_en='The ICC, Non-Cooperation and the Cost of Impunity in Libya: Lessons from 2025', pub='cicc', url=CICC, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
+ dict(id='dw-violence', date='2025-12-01', kind='press', lang='en', t_en='Femicides in Libya spark calls for tougher laws', t_ar='قتل النساء في ليبيا يثير مطالب بتشديد القوانين', pub='dw', url='https://amp.dw.com/en/libya-femicides-laws-womens-rights-feminism-violence-un/a-74970845', note_en='Quoted as LCW director on barriers to reporting violence and collecting reliable data', note_ar='تصريح بصفتي مدير رصد عن عوائق الإبلاغ عن العنف وجمع بيانات موثوقة'),
  dict(id='upr', date='2025-08-26', kind='statement', lang='en', t_en="Oral statement on Libya's human rights record", t_ar='مداخلة شفهية عن سجل ليبيا في حقوق الإنسان', pub='upr', url=UPR, url_ar=UPR_AR, note_en='Delivered on behalf of LCW', note_ar='ألقيتها باسم «رصد»'),
+ dict(id='efe-njeem', date='2025-01-24', kind='press', lang='es', t_en='Italy’s return of Osama Elmasry Njeem to Libya', t_ar='إعادة إيطاليا أسامة المصري نجيم إلى ليبيا', pub='swiss', url='https://www.swissinfo.ch/spa/ong-acusa-a-italia-de-%22complicidad%22-por-repatriar-a-jefe-policial-libio-buscado-por-la-cpi/88775397', note_en='Quoted by EFE as LCW director on the consequences for accountability', note_ar='تصريح لوكالة EFE بصفتي مدير رصد عن أثر القرار في جهود المساءلة'),
  dict(id='unsc', date='2024-12-16', kind='statement', lang='en', t_en='Briefing on the situation in Libya', t_ar='إحاطة عن الوضع في ليبيا', pub='unsc', url=UNSC_EN, url_ar=UNSC_AR, note_en='Delivered on behalf of LCW', note_ar='قدّمتها باسم «رصد»'),
  dict(id='un-press', date='2024-12-16', kind='press', lang='en', t_en='Security Council meeting on Libya (SC/15938)', pub='un', url=UNPRESS),
  dict(id='an', date='2024-12', kind='press', lang='en', t_en='UN must put justice for torture victims in Libya ahead of election plans, Security Council told', pub='an', url=ARABNEWS),
+ dict(id='cicc-asp22-interview', date='2024-03-21', kind='press', lang='en', t_en='Libya Accountability Updates: Expert insight from ASP22', t_ar='مستجدات المساءلة في ليبيا: حوار بشأن الدورة 22 لجمعية الدول الأطراف', pub='cicc', url='https://coalitionfortheicc.org/node/3613', note_en='Interviewed by Lawyers for Justice in Libya as LCW director on accountability and access to justice', note_ar='مقابلة أجرتها منظمة محامون من أجل العدالة في ليبيا معي بصفتي مدير رصد عن المساءلة والوصول إلى العدالة'),
  dict(id='asp22', date='2023-12-07', kind='statement', lang='en', t_en='General debate statement of LCW, Lawyers for Justice in Libya and partner organisations', t_ar='كلمة «رصد» ومنظمة «محامون من أجل العدالة في ليبيا» ومنظمات شريكة في المناقشة العامة', pub='asp', url=ASP22, note_en='Delivered on behalf of the organisations', note_ar='ألقيتها باسم المنظمات'),
  dict(id='omct', date='2023', kind='article', lang='en', t_en='Libya: call for justice for enforced disappearance victims', pub='omct', url=OMCT),
 ]
@@ -183,7 +188,7 @@ MONTHS = {'en': ['January','February','March','April','May','June','July','Augus
 KIND = {'article': ('Article', 'مقال', 'pen-line'), 'statement': ('Statement', 'بيان', 'landmark'),
         'report': ('Institutional report', 'تقرير مؤسسي', 'file-text'), 'press': ('Coverage', 'تغطية', 'newspaper'),
         'honour': ('Membership', 'عضوية', 'award')}
-LANGNAME = {'en': ('English', 'بالإنجليزية'), 'ar': ('Arabic', 'بالعربية')}
+LANGNAME = {'en': ('English', 'بالإنجليزية'), 'ar': ('Arabic', 'بالعربية'), 'es': ('Spanish', 'بالإسبانية')}
 
 def fdate(d, lang):
     p = d.split('-')
@@ -674,19 +679,19 @@ def work_page(lang):
       ('بالإنجليزية' if ar else 'English', 'مركز Ceasefire للحقوق المدنية' if ar else 'Ceasefire Centre for Civilian Rights', 'صفحة الكاتب' if ar else 'Author page', CF_AUTHOR),
     ], ['newspaper', 'newspaper', 'newspaper', 'globe'])
     if ar:
-        intro = 'مختارات من مقالاتي، والبيانات التي ألقيتها، والتقارير المؤسسية لمنظمة رصد الجرائم في ليبيا («رصد»)، وتغطيات إعلامية لعملي. ليست قائمة كاملة، وفيها أهم ما نُشر. يظهر نوع كل عنصر بجانب تاريخه.'
-        secs = [('articles', 'مقالات', work_items(by_kind('article'), lang, True)),
-                ('statements', 'بيانات', work_items(by_kind('statement'), lang, True)),
-                ('reports', 'تقارير مؤسسية', '<p class="note">تصدر هذه التقارير باسم «رصد» بوصفها مؤسسة، ويعدّها فريقها.</p>' + work_items(by_kind('report'), lang, True)),
-                ('coverage', 'في الإعلام', work_items(by_kind('press'), lang, True)),
+        intro = 'مختارات من مقالاتي، ومداخلاتي باسم منظمة رصد الجرائم في ليبيا وشركائها، وتقارير الفريق، ومقابلات وتغطيات تناولت عملي.'
+        secs = [('articles', 'كتابات شخصية', work_items(by_kind('article'), lang, True)),
+                ('statements', 'مداخلات باسم رصد وشركائها', work_items(by_kind('statement'), lang, True)),
+                ('reports', 'تقارير مؤسسية', '<p class="note">يعدّ فريق رصد هذه التقارير، وتصدر باسم المنظمة أو بالتعاون مع شركائها. أدرجها هنا ضمن العمل المؤسسي الذي أقوده، لا ضمن كتاباتي الشخصية.</p>' + work_items(by_kind('report'), lang, True)),
+                ('coverage', 'مقابلات وتغطيات إعلامية', work_items(by_kind('press'), lang, True)),
                 ('outlets', 'أين أكتب', outlets)]
         h1 = 'أعمال مختارة'
     else:
-        intro = 'A selection of articles I wrote, statements I delivered, reports published by Libya Crimes Watch, which I lead, and coverage of my work. It is not a complete list. Each entry shows its type next to the date.'
-        secs = [('articles', 'Articles', work_items(by_kind('article'), lang, True)),
-                ('statements', 'Statements', work_items(by_kind('statement'), lang, True)),
-                ('reports', 'Institutional reports', '<p class="note">Reports that Libya Crimes Watch publishes as an organisation. Its teams research and write them.</p>' + work_items(by_kind('report'), lang, True)),
-                ('coverage', 'Coverage', work_items(by_kind('press'), lang, True)),
+        intro = 'Selected articles I wrote, statements I delivered on behalf of Libya Crimes Watch and its partners, reports by the LCW team, and interviews and coverage of my work.'
+        secs = [('articles', 'Personal writing', work_items(by_kind('article'), lang, True)),
+                ('statements', 'Statements on behalf of LCW and partners', work_items(by_kind('statement'), lang, True)),
+                ('reports', 'Institutional reports', '<p class="note">The LCW team produces these reports, sometimes jointly with partner organisations. I list them here as part of the work I lead at LCW, not as personal publications.</p>' + work_items(by_kind('report'), lang, True)),
+                ('coverage', 'Interviews and media coverage', work_items(by_kind('press'), lang, True)),
                 ('outlets', 'Where I write', outlets)]
         h1 = 'Selected work'
     main = f'<div class="ph"><h1>{h1}</h1><p>{intro}</p></div>\n' + '\n'.join(g(i, l, c) for i, l, c in secs) + '\n'
