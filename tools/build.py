@@ -427,6 +427,8 @@ def en_about():
     ids = pairs([(ic('orcid', True) + 'ORCID', ext('https://orcid.org/0009-0000-8653-0384', '0009-0000-8653-0384')),
                  (ic('googlescholar', True) + 'Google Scholar', ext('https://scholar.google.com/citations?user=PsMvNR0AAAAJ', 'PsMvNR0AAAAJ')),
                  (ic('arrow-up-right') + 'ResearchGate', ext('https://www.researchgate.net/profile/Ali-Omar-25', 'View profile')),
+                 (ic('arrow-up-right') + 'SSRN', ext('https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=11437469', 'View profile')),
+                 (ic('arrow-up-right') + 'Academia.edu', ext('https://independent.academia.edu/AliOmar466', 'View profile')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
     main = f'''
 <div class="ph"><h1>About</h1><p>I wrote the biographies on this page in the third person so that journalists and event organisers can use them as they are.</p></div>
@@ -617,6 +619,8 @@ def ar_about():
     ids = pairs([(ic('orcid', True) + 'ORCID', ext('https://orcid.org/0009-0000-8653-0384', '0009-0000-8653-0384')),
                  (ic('googlescholar', True) + 'Google Scholar', ext('https://scholar.google.com/citations?user=PsMvNR0AAAAJ', 'PsMvNR0AAAAJ')),
                  (ic('arrow-up-right') + 'ResearchGate', ext('https://www.researchgate.net/profile/Ali-Omar-25', 'عرض الملف')),
+                 (ic('arrow-up-right') + 'SSRN', ext('https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=11437469', 'عرض الملف')),
+                 (ic('arrow-up-right') + 'Academia.edu', ext('https://independent.academia.edu/AliOmar466', 'عرض الملف')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
     main = f'''
 <div class="ph"><h1>التعريف</h1><p>كتبتُ النبذات في هذه الصفحة بصيغة الغائب، ليستخدمها الصحفيون ومنظمو الفعاليات كما هي.</p></div>
