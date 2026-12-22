@@ -458,7 +458,9 @@ HELP = {
 
 def help_list(lang):
     rows = HELP[lang]
-    return '<ul class="list help">' + ''.join(f'<li class="has-i"><span class="ib">{ic(i)}</span><div><span class="t">{t}</span><span class="s">{d}</span></div></li>' for t, d, i in rows) + '</ul>'
+    qwoted = 'https://app.qwoted.com/sources/aliaspli'
+    label = 'التواصل عبر Qwoted' if lang == 'ar' else 'Connect via Qwoted'
+    return '<ul class="list help">' + ''.join(f'<li class="has-i"><span class="ib">{ic(i)}</span><div><span class="t">{t}</span><span class="s">{d}</span>' + (f'<span class="s"><a href="{qwoted}" target="_blank" rel="noopener me">{label}</a></span>' if n == 0 else '') + '</div></li>' for n, (t, d, i) in enumerate(rows)) + '</ul>'
 
 def contact_form(lang):
     ar = lang == 'ar'
