@@ -276,8 +276,8 @@ def jsonld(lang, key, title, desc):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
 CUR = ' aria-current="page"'
-SOC_ICON = {'LinkedIn': ic('briefcase'), 'X': ic('x', True), 'Bluesky': ic('bluesky', True), 'Facebook': ic('facebook', True),
-            'Instagram': ic('instagram', True), 'Medium': ic('book-open'), 'Linktree': ic('linktree', True)}
+SOC_ICON = {'LinkedIn': ic('linkedin', True), 'X': ic('x', True), 'Bluesky': ic('bluesky', True), 'Facebook': ic('facebook', True),
+            'Instagram': ic('instagram', True), 'Medium': ic('medium', True), 'Linktree': ic('linktree', True)}
 REVEAL = '''<script>
 (function(){var h=document.documentElement;h.classList.remove('nojs');if(!('IntersectionObserver' in window))return;h.classList.add('js');
 var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
@@ -368,7 +368,7 @@ def page(lang, key, main, script=False):
 def en_home():
     cur = ''
     recent = work_items(['rsa', 'icj', 'mitiga', 'annual', 'minbar'], 'en')
-    lcw = '''<div class="prose"><p>Libya Crimes Watch is an independent organisation registered in the United Kingdom and led by survivors of grave abuses. Its field researchers document violations across Libya.</p>
+    lcw = '''<div class="prose"><p>Libya Crimes Watch is an independent, survivor-led, transnational Libyan human rights organisation, registered in the United Kingdom. Its field researchers document violations across Libya.</p>
 <p>Its reports and figures, and the way to report a case, are on its own website.</p>
 </div>
 <p class="more"><a href="https://lcw.ngo/en/" target="_blank" rel="noopener">lcw.ngo''' + OUTARR() + '''</a></p>'''
@@ -555,7 +555,7 @@ def en_privacy():
 def ar_home():
     cur = 'ar/'
     recent = work_items(['rsa', 'icj', 'aj-may', 'annual', 'aj-feb'], 'ar')
-    lcw = '''<div class="prose"><p>«رصد» منظمة حقوقية مستقلة مسجّلة في المملكة المتحدة، يقودها ناجون من انتهاكات جسيمة، ويوثّق باحثوها الميدانيون الانتهاكات في أنحاء ليبيا.</p>
+    lcw = '''<div class="prose"><p>«رصد» منظمة حقوقية ليبية مستقلة عابرة للحدود يقودها ناجون، مسجّلة في المملكة المتحدة، ويوثّق باحثوها الميدانيون الانتهاكات في أنحاء ليبيا.</p>
 <p>تقاريرها وإحصاءاتها، وطريقة الإبلاغ عن الحالات، موجودة في موقعها.</p>
 </div>
 <p class="more"><a href="https://lcw.ngo/" target="_blank" rel="noopener">lcw.ngo''' + OUTARR() + '''</a></p>'''
