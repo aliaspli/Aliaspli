@@ -9,7 +9,7 @@ import json, os, sys, html
 OUT = sys.argv[1]
 PREVIEW = '--preview' in sys.argv
 SITE = 'https://aliaspli.com/'
-UPDATED = '2026-12-14'
+UPDATED = '2026-12-23'
 HERE = os.path.dirname(os.path.abspath(__file__))
 e = html.escape
 
@@ -66,9 +66,11 @@ ARABNEWS = 'https://www.arabnews.com/node/2583338/middle-east'
 LCW_ANNUAL_EN = 'https://lcw.ngo/en/p/126pn'
 LCW_ANNUAL_AR = 'https://lcw.ngo/wp-content/uploads/2026/04/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-2025-%E2%80%93-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%E2%80%93-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D9%8A%D9%83%D8%B1%D9%91%D8%B3-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D9%88%D9%8A%D9%82%D9%88%D9%91%D8%B6-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%E2%80%93-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7.pdf'
 
-SAME_AS = ["https://aliaspli.com/", "https://aliaspli.com/ar/", "https://aliaspli.me/",
+SAME_AS = ["https://aliaspli.me/",
            "https://www.wikidata.org/wiki/Q136680124", "https://orcid.org/0009-0000-8653-0384",
-           "https://scholar.google.com/citations?user=PsMvNR0AAAAJ", "https://zenodo.org/records/17635401",
+           "https://scholar.google.com/citations?user=PsMvNR0AAAAJ", "https://www.researchgate.net/profile/Ali-Omar-25",
+           "https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=11437469", "https://independent.academia.edu/AliOmar466",
+           "https://profile.hcommons.org/members/aliaspli/", "https://app.qwoted.com/sources/aliaspli", "https://zenodo.org/records/17635401",
            "https://x.com/aliaspli", "https://www.linkedin.com/in/aliaspli", "https://www.instagram.com/aliaspli",
            "https://www.facebook.com/aliaspli", "https://bsky.app/profile/aliaspli.com", "https://linktr.ee/aliaspli",
            "https://medium.com/@aliaspli", AJ_AUTHOR, ARABY, "https://www.ceasefire.org/author/ali/"]
@@ -158,11 +160,13 @@ PUB = {  # publisher names in both languages
  'an': ('Arab News', 'عرب نيوز'), 'rsa': ('London', 'لندن'),
  'swiss': ('EFE via SWI swissinfo.ch', 'وكالة EFE عبر SWI swissinfo.ch'),
  'dw': ('Deutsche Welle (DW)', 'دويتشه فيله (DW)'),
+ 'kritica': ('Kritica', 'كريتيكا'),
 }
 # kind: article = his own writing; statement = delivered by him; report = institutional (LCW); press = coverage of his work
 WORK = [
  dict(id='rsa', date='2026-12', kind='honour', lang='en', t_en='Fellow of the Royal Society of Arts (FRSA)', t_ar='زمالة الجمعية الملكية للفنون (FRSA)', pub='rsa', url=None),
  dict(id='icj', date='2026-06', kind='report', lang='en', t_en='The Cost of EU-Libya Migration Cooperation', t_ar='كلفة تعاون الاتحاد الأوروبي مع ليبيا في ملف الهجرة', pub='icj', url=ICJ, note_en='Available in English and Arabic', note_ar='متاح بالعربية والإنجليزية'),
+ dict(id='kritica-interview', date='2026-06-25', kind='press', lang='it', t_en='In Libya, migrants increasingly persecuted, including by the population', t_ar='في ليبيا، المهاجرون يتعرضون لملاحقة متزايدة حتى من السكان', pub='kritica', url='https://kritica.it/en/africa/interview-with-ali-omar-regarding-libyas-crimes-watch/', note_en='Interviewed by Andrea Umbrello as LCW director on arbitrary detention of migrants, EU migration policy and abuses that go unreported', note_ar='مقابلة أجراها أندريا أومبريلو معي بصفتي مدير رصد عن الاعتقال التعسفي للمهاجرين وسياسة الهجرة الأوروبية وانتهاكات لا يُبلَّغ عنها'),
  dict(id='mitiga', date='2026-05-26', kind='article', lang='en', t_en="From Mitiga to The Hague: What does the El Hishri case mean for Libya's victims?", pub='cf', url=CF_MITIGA),
  dict(id='aj-may', date='2026-05-19', kind='article', lang='ar', t_ar='الهيشري في لاهاي.. بداية سقوط الإفلات من العقاب في ليبيا', pub='aj', url=AJ_MAY),
  dict(id='cicc-may', date='2026-05', kind='press', lang='en', t_en='Khaled Mohamed Ali El Hishri confirmation of charges hearing to open before the ICC: a long-awaited step in the fight against impunity in Libya', pub='cicc', url=CICC_HISHRI, note_en='Quoted', note_ar='تتضمّن تصريحاً لي'),
@@ -188,7 +192,7 @@ MONTHS = {'en': ['January','February','March','April','May','June','July','Augus
 KIND = {'article': ('Article', 'مقال', 'pen-line'), 'statement': ('Statement', 'بيان', 'landmark'),
         'report': ('Institutional report', 'تقرير مؤسسي', 'file-text'), 'press': ('Coverage', 'تغطية', 'newspaper'),
         'honour': ('Membership', 'عضوية', 'award')}
-LANGNAME = {'en': ('English', 'بالإنجليزية'), 'ar': ('Arabic', 'بالعربية'), 'es': ('Spanish', 'بالإسبانية')}
+LANGNAME = {'en': ('English', 'بالإنجليزية'), 'ar': ('Arabic', 'بالعربية'), 'es': ('Spanish', 'بالإسبانية'), 'it': ('Italian', 'بالإيطالية')}
 
 def fdate(d, lang):
     p = d.split('-')
@@ -429,6 +433,7 @@ def en_about():
                  (ic('arrow-up-right') + 'ResearchGate', ext('https://www.researchgate.net/profile/Ali-Omar-25', 'View profile')),
                  (ic('arrow-up-right') + 'SSRN', ext('https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=11437469', 'View profile')),
                  (ic('arrow-up-right') + 'Academia.edu', ext('https://independent.academia.edu/AliOmar466', 'View profile')),
+                 (ic('arrow-up-right') + 'Knowledge Commons', ext('https://profile.hcommons.org/members/aliaspli/', 'View profile')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
     main = f'''
 <div class="ph"><h1>About</h1><p>I wrote the biographies on this page in the third person so that journalists and event organisers can use them as they are.</p></div>
@@ -621,6 +626,7 @@ def ar_about():
                  (ic('arrow-up-right') + 'ResearchGate', ext('https://www.researchgate.net/profile/Ali-Omar-25', 'عرض الملف')),
                  (ic('arrow-up-right') + 'SSRN', ext('https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=11437469', 'عرض الملف')),
                  (ic('arrow-up-right') + 'Academia.edu', ext('https://independent.academia.edu/AliOmar466', 'عرض الملف')),
+                 (ic('arrow-up-right') + 'Knowledge Commons', ext('https://profile.hcommons.org/members/aliaspli/', 'عرض الملف')),
                  (ic('wikidata', True) + 'Wikidata', ext('https://www.wikidata.org/wiki/Q136680124', 'Q136680124'))])
     main = f'''
 <div class="ph"><h1>التعريف</h1><p>كتبتُ النبذات في هذه الصفحة بصيغة الغائب، ليستخدمها الصحفيون ومنظمو الفعاليات كما هي.</p></div>
